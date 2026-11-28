@@ -87,3 +87,8 @@ Followers flat at 440. Zero saves on every reel; comments almost zero; no FUND c
 What worked: grandparent / real-person story hooks with a number (skip 34-35%, watch 11-14 s); the advice POV at the evening slot.
 What didn't: consumer/shopping hooks (40 TVs, camping) skip 48-55%; "Part 2" of a series 67%.
 Changes for Nov 29: (1) no Jay reel (the Jay niece 401k reel posting today is the last Jay test); (2) one reel with a saveable payoff (3-question checklist + "save this") to test saves; (3) keep a sourced real person at 2:30 PM (Anne Scheiber), hook built on a supported number; (4) papercraft "Grandma's garden" at 8:30 AM as the first format test against the flat cartoon.
+- 2026-11-28 13:31 UTC (posting "Jay's niece"): Nov 27 reels at 13-24 h. Black Friday cart POV (7:30 PM Black Friday) at 13 h: only 16 views,
+  100% skip, 2.0 s avg: Instagram barely distributed it (first 12 viewers all skipped). Likely causes: holiday-night slot plus a "cart vs portfolio"
+  hook that reads like an ad. Sylvia Bloom at 18 h: 149 views (flat since 5 h), skip 40.9%. Jay 40 TVs at 24 h: 125, 48.2%. Advice POV 172 final.
+  Pattern: each reel gets ~110-150 views in the first 5 h, then stops; only the janitor and advice POV kept growing overnight.
+  Keep consumer/shopping comparisons out; lead with a person, not a product.
