@@ -92,3 +92,7 @@ Changes for Nov 29: (1) no Jay reel (the Jay niece 401k reel posting today is th
   hook that reads like an ad. Sylvia Bloom at 18 h: 149 views (flat since 5 h), skip 40.9%. Jay 40 TVs at 24 h: 125, 48.2%. Advice POV 172 final.
   Pattern: each reel gets ~110-150 views in the first 5 h, then stops; only the janitor and advice POV kept growing overnight.
   Keep consumer/shopping comparisons out; lead with a person, not a product.
+- 2026-11-28 19:31 UTC (posting "Grandpa's landline"): Jay's niece 401k at 6 h: 124 views, skip 38.5%, avg 8.4 s, a clear improvement on
+  Jay 40 TVs (48.2%) — a person/family question hook beats a shopping hook even with the same character. Sylvia Bloom at 24 h (afternoon-slot
+  test): 151 views, skip 41%, avg 7.1 s; final verdict: afternoon real-person stories perform about the same as morning ones, below the
+  evening janitor. BF cart POV at 19 h: 23 views, skip 94.7% (confirmed flop).
