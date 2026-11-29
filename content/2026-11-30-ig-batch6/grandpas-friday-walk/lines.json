@@ -1,0 +1,47 @@
+[
+ {
+  "show": "Every Friday for 40 years, Grandpa walked to the bank.",
+  "say": "Every Friday for forty years, Grandpa walked to the bank.",
+  "gap": 0.4
+ },
+ {
+  "show": "Same coat. Same route. Past the bakery, over the bridge.",
+  "say": "Same coat. Same route. Past the bakery, over the bridge.",
+  "gap": 0.35
+ },
+ {
+  "show": "He'd wait in line with his little passbook and put a bit away.",
+  "say": "He'd wait in line with his little passbook and put a bit away.",
+  "gap": 0.35
+ },
+ {
+  "show": "The teller stamped the date. That stamp was his receipt.",
+  "say": "The teller stamped the date. That stamp was his receipt.",
+  "gap": 0.4
+ },
+ {
+  "show": "Nothing fancy. He just never skipped a Friday.",
+  "say": "Nothing fancy. He just never skipped a Friday.",
+  "gap": 0.45
+ },
+ {
+  "show": "Today there's no teller, and no promise it grows. It can go down. But you still don't need much to start.",
+  "say": "Today there's no teller, and no promise it grows. It can go down. But you still don't need much to start.",
+  "gap": 0.4
+ },
+ {
+  "show": "We're building BLOK so anyone can own a fund of their own, from $10.",
+  "say": "We're building Block so anyone can own a fund of their own, from ten dollars.",
+  "gap": 0.35
+ },
+ {
+  "show": "What did your grandparents do every Friday? Tell me below.",
+  "say": "What did your grandparents do every Friday? Tell me below.",
+  "gap": 0.3
+ },
+ {
+  "show": "Comment FUND and I'll send you the 7 questions private banks ask on day one.",
+  "say": "Comment Fund, and I'll send you the seven questions private banks ask on day one.",
+  "gap": 0
+ }
+]

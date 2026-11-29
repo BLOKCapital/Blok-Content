@@ -60,3 +60,12 @@ Folder `content/2026-11-29-ig-batch5/`. Scripts, data and gate receipts: `hooks-
 |---|---|---|---|---|
 | 2026-11-29 19:30 | 14:30 / 01:00 | `anne-scheiber/anne-scheiber.mp4` | a11c3f5e75fa7fb4e893de5aefd75c8e | scheduled |
 | 2026-11-30 00:30 | 19:30 / 06:00 | `first-paycheck-3-questions/first-paycheck-3-questions.mp4` | 71b1481911ab5494fb8c83cf98221c17 | scheduled |
+
+## 2026-11-30 · Instagram Reels batch 6 (same standing approval)
+Folder `content/2026-11-30-ig-batch6/`. Scripts, data and gate receipts: `hooks-and-scripts.md`.
+
+| When (UTC) | ET / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-11-30 13:30 | 08:30 / 19:00 | `grandpas-friday-walk/grandpas-friday-walk.mp4` (papercraft) | 4a36d536919cd3f097b15d6681a548e0 | scheduled |
+| 2026-11-30 19:30 | 14:30 / 01:00 | `jay-subscriptions/jay-subscriptions.mp4` | a8829bd4e7a51dfbf38927623e14980f | scheduled |
+| 2026-12-01 00:30 | 19:30 / 06:00 | `first-in-family-pov/first-in-family-pov.mp4` | 811debba3c54e243d3209158c101ca02 | scheduled |

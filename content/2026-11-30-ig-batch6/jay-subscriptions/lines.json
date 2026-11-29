@@ -1,0 +1,11 @@
+[
+ {"show":"Jay's grandpa asked what he owns. Jay started listing subscriptions.","say":"Jay's grandpa asked what he owns. Jay started listing subscriptions.","gap":0.4},
+ {"show":"Streaming. Music. Cloud storage. A gym he hasn't seen since March.","say":"Streaming. Music. Cloud storage. A gym he hasn't seen since March.","gap":0.4},
+ {"show":"Grandpa said, \"Kid, those own you.\"","say":"Grandpa said, kid, those own you.","gap":0.45},
+ {"show":"Fair. Nine payments a month, and none of it is his.","say":"Fair. Nine payments a month, and none of it is his.","gap":0.4},
+ {"show":"So this month he picked one thing to own instead. A small piece of a fund.","say":"So this month he picked one thing to own instead. A small piece of a fund.","gap":0.4},
+ {"show":"No promise it grows. It's just his.","say":"No promise it grows. It's just his.","gap":0.4},
+ {"show":"We're building BLOK so anyone can own a fund of their own, from $10.","say":"We're building Block so anyone can own a fund of their own, from ten dollars.","gap":0.35},
+ {"show":"How many subscriptions do you pay for? Drop a number below.","say":"How many subscriptions do you pay for? Drop a number below.","gap":0.3},
+ {"show":"Comment FUND and I'll send you the 7 questions private banks ask on day one.","say":"Comment Fund, and I'll send you the seven questions private banks ask on day one.","gap":0}
+]
