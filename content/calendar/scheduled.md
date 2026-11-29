@@ -51,7 +51,7 @@ Folder `content/papercraft/2026-11-29-grandmas-garden/`. Same standing approval.
 
 | When (UTC) | ET / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-11-29 13:30 | 08:30 / 19:00 | `grandmas-garden.mp4` | 89b26f1a2bc95cbd89e2593fd17315da | scheduled |
+| 2026-11-29 13:30 | 08:30 / 19:00 | `grandmas-garden.mp4` | 89b26f1a2bc95cbd89e2593fd17315da | posted [DgU8RnUxv7b](https://www.instagram.com/reel/DgU8RnUxv7b/) |
 
 ## 2026-11-29 · Instagram Reels batch 5 (same standing approval; slot A is the papercraft reel above)
 Folder `content/2026-11-29-ig-batch5/`. Scripts, data and gate receipts: `hooks-and-scripts.md`.

@@ -117,3 +117,4 @@ Worked: person-first hooks with a family member or a real person and a number; g
 Didn't: product/shopping comparisons (BF cart 95% skip, 40 TVs 48%).
 Changes for Nov 30: (1) every hook names a person in the first 3 words; (2) papercraft gets a grandparent then-vs-now ("Grandpa's Friday walk") to test the style on the best-performing theme; (3) Jay kept but with a family hook (grandpa) since the niece version beat the TVs version by 10 points of skip; (4) POV answers its own questions on screen (answers as a checklist = saveable).
 Papercraft verdict pending: Grandma's garden posts Nov 29 8:30 AM ET; judge at 18-24 h before adding more papercraft slots.
+Nov 29 13:31 UTC: Grandma's garden (first papercraft) published, https://www.instagram.com/reel/DgU8RnUxv7b/. Judge vs flat reels at the Nov 30 daily review.
