@@ -96,3 +96,6 @@ Changes for Nov 29: (1) no Jay reel (the Jay niece 401k reel posting today is th
   Jay 40 TVs (48.2%) — a person/family question hook beats a shopping hook even with the same character. Sylvia Bloom at 24 h (afternoon-slot
   test): 151 views, skip 41%, avg 7.1 s; final verdict: afternoon real-person stories perform about the same as morning ones, below the
   evening janitor. BF cart POV at 19 h: 23 views, skip 94.7% (confirmed flop).
+- 2026-11-29 00:31 UTC (posting "Leftovers POV"): Grandpa's landline at 5 h: 161 views (fastest 5-hour start yet), skip 46.9%, avg 9.7 s,
+  first save and first share on any reel (1 each). Jay's niece at 11 h: 124 views (flat), skip 38.5%, avg 8.4 s.
+  Read: the "then vs now" family story earns saves/shares even with higher skip; the 3-question checklist reel (Nov 29 7:30 PM) is the next save test.
