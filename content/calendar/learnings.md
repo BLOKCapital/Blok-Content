@@ -99,3 +99,21 @@ Changes for Nov 29: (1) no Jay reel (the Jay niece 401k reel posting today is th
 - 2026-11-29 00:31 UTC (posting "Leftovers POV"): Grandpa's landline at 5 h: 161 views (fastest 5-hour start yet), skip 46.9%, avg 9.7 s,
   first save and first share on any reel (1 each). Jay's niece at 11 h: 124 views (flat), skip 38.5%, avg 8.4 s.
   Read: the "then vs now" family story earns saves/shares even with higher skip; the 3-question checklist reel (Nov 29 7:30 PM) is the next save test.
+
+## 2026-11-29 daily review (02:14 UTC)
+| Reel | Age | Views | Skip | Avg watch | L/C/S/Saves |
+|---|---|---|---|---|---|
+| Janitor (Read P3) | 2.3 d | 213 | 35.2% | 11.4 s | 2/0/0/0 |
+| Thanksgiving advice POV | 2 d | 172 | 37.8% | 13.5 s | 2/0/0/0 |
+| Grandpa's landline | 7 h | 164 | 46.6% | 9.7 s | 1/0/1/1 |
+| Sylvia Bloom | 31 h | 151 | 41% | 7.1 s | 2/0/0/0 |
+| Grandma one question | 2.5 d | 131 | 33.9% | 13.6 s | 3/0/0/0 |
+| Jay 40 TVs | 37 h | 125 | 48.2% | 6.7 s | 4/0/0/0 |
+| Jay's niece 401k | 13 h | 124 | 38.5% | 8.4 s | 3/0/0/0 |
+| Leftovers POV | 2 h | 106 | 44.4% | 7.0 s | 0/0/0/0 |
+| BF cart POV | 26 h | 25 | 95% | 1.8 s | 0 |
+Followers 440 (flat all week). 1 save and 1 share in total, both on Grandpa's landline. Comments ~0, no FUND comments.
+Worked: person-first hooks with a family member or a real person and a number; grandparent then-vs-now earns the first save/share.
+Didn't: product/shopping comparisons (BF cart 95% skip, 40 TVs 48%).
+Changes for Nov 30: (1) every hook names a person in the first 3 words; (2) papercraft gets a grandparent then-vs-now ("Grandpa's Friday walk") to test the style on the best-performing theme; (3) Jay kept but with a family hook (grandpa) since the niece version beat the TVs version by 10 points of skip; (4) POV answers its own questions on screen (answers as a checklist = saveable).
+Papercraft verdict pending: Grandma's garden posts Nov 29 8:30 AM ET; judge at 18-24 h before adding more papercraft slots.
