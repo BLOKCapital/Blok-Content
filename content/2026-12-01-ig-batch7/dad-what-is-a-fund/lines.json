@@ -1,0 +1,42 @@
+[
+ {
+  "show": "POV: your dad just asked what a fund actually is. Save this for him.",
+  "say": "POV: your dad just asked what a fund actually is. Save this for him.",
+  "gap": 0.4
+ },
+ {
+  "show": "One. A fund is a basket that often holds small pieces of many companies.",
+  "say": "One. A fund is a basket that often holds small pieces of many companies.",
+  "gap": 0.4
+ },
+ {
+  "show": "Two. Someone sets the rules for what goes into the basket.",
+  "say": "Two. Someone sets the rules for what goes into the basket.",
+  "gap": 0.4
+ },
+ {
+  "show": "Three. Its value moves with what's inside. Up, and down.",
+  "say": "Three. Its value moves with what's inside. Up, and down.",
+  "gap": 0.4
+ },
+ {
+  "show": "So before any fund, ask what's inside, and who decides.",
+  "say": "So before any fund, ask what's inside, and who decides.",
+  "gap": 0.4
+ },
+ {
+  "show": "We're building BLOK so anyone can own a fund of their own, from $10.",
+  "say": "We're building Block so anyone can own a fund of their own, from ten dollars.",
+  "gap": 0.4
+ },
+ {
+  "show": "Who explained money to you first? Tell me below.",
+  "say": "Who explained money to you first? Tell me below.",
+  "gap": 0.4
+ },
+ {
+  "show": "Comment FUND and I'll send you the 7 questions private banks ask on day one.",
+  "say": "Comment Fund, and I'll send you the seven questions private banks ask on day one.",
+  "gap": 0
+ }
+]

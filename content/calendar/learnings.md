@@ -120,3 +120,21 @@ Papercraft verdict pending: Grandma's garden posts Nov 29 8:30 AM ET; judge at 1
 Nov 29 13:31 UTC: Grandma's garden (first papercraft) published, https://www.instagram.com/reel/DgU8RnUxv7b/. Judge vs flat reels at the Nov 30 daily review.
 Nov 29 19:31 UTC stats: Grandma's garden (papercraft, 6 h) 132 views, 121 reach, 40.8% skip, 8.1 s avg watch, 1 like, 1 share. Same-age flat reels for comparison: Leftovers POV 112 views / 51.9% skip; Jay niece 127 / 38.7%; Grandpa landline 182 / 52.1% (1 save, 1 share). Early read: papercraft holds attention as well as the flat family reels and beat the POV format; not a breakout. Final verdict at the Nov 30 daily review. Anne Scheiber published 19:31 UTC, https://www.instagram.com/reel/DgVliMWiO8e/.
 Nov 30 00:31 UTC stats: Grandma's garden (11 h) 141 views, 41.9% skip, 0 saves, 1 share; plateaued like the others. Anne Scheiber (5 h) 135 views, 40.2% skip, 10.4 s avg watch (best watch time yet), 1 save, the second save on the account. Leftovers POV 113, 51.4%. Named-real-person story with sources is now our best for watch time and saves. First-paycheck checklist (save test) published 00:31 UTC, https://www.instagram.com/reel/DgWH3kLA-gH/; check its saves at the Nov 30 review.
+
+## 2026-11-30 daily review (02:14 UTC)
+| Reel | Age | Views | Skip | Avg watch | L/C/Sh/Saves |
+|---|---|---|---|---|---|
+| Janitor (Read P3) | 3.3 d | 214 | 35.5% | 11.3 s | 2/0/0/0 |
+| Grandpa's landline | 31 h | 183 | 52.4% | 8.8 s | 1/0/1/1 |
+| Thanksgiving advice POV | 3 d | 172 | 37.8% | 13.5 s | 2/0/0/0 |
+| Sylvia Bloom | 55 h | 151 | 41% | 7.1 s | 2/0/0/0 |
+| Grandma's garden (papercraft) | 13 h | 146 | 44.8% | 7.4 s | 1/0/1/0 |
+| Anne Scheiber | 7 h | 135 | 40.2% | 10.4 s | 2/0/0/1 |
+| Jay's niece 401k | 37 h | 127 | 38.7% | 8.3 s | 3/0/0/0 |
+| Leftovers POV | 26 h | 113 | 51.4% | 7.1 s | 1/0/0/0 |
+| First-paycheck checklist | 2 h | 25 | 26.1% | 8.6 s | 0/0/0/0 |
+Followers 440 (flat). Saves on the account: 2 (Grandpa's landline, Anne Scheiber). Comments: 0 since Nov 26.
+Papercraft verdict (Grandma's garden at 13 h): 146 views, middle of the pack; skip 44.8% is worse than the best flat person stories (35-41%) and avg watch 7.4 s is below them. Not a breakout, not a flop. Keep exactly one papercraft per day for one more test (Grandpa's Friday walk posts Nov 30 08:30 ET, the best-performing grandparent theme); if it also lands mid-pack, drop papercraft to every other day.
+Worked: named real person + a surprising number (janitor, Anne Scheiber: best watch time and a save). The first-paycheck checklist opened at 26% skip, the lowest first-2-hour skip yet: "POV: your little sister" + "Save this" is a strong open; check saves at 18 h.
+Didn't: generic POV with no person (Leftovers 51%), and papercraft did not lift watch time on its own.
+Changes for Dec 1: (1) slot B is another sourced real-person story with a dollar figure in the hook (Anne/janitor pattern, our best); (2) slot C reuses the "POV: your [family member] just..." + numbered on-screen checklist + "Save this" open that gave the lowest early skip; (3) papercraft stays one slot, but with a real-person-style story beat (a named grandparent and a single number) instead of a pure metaphor.

@@ -1,0 +1,28 @@
+OK   0   0.25s match=1.00
+   want: He never earned more than fourteen thousand dollars a year. He set aside thirty-six million for education.
+   heard: He never earned more than $14,000 a year. He set aside $36 million for education.
+OK   1   6.79s match=1.00
+   want: Theodore Johnson worked for UPS, the delivery company, for decades.
+   heard: Theodore Johnson worked for UPS, the delivery company, for decades.
+OK   2  11.19s match=0.92
+   want: Every year, he bought as much of its stock as he could.
+   heard: Every year, he bought as much of his stock as he could.
+OK   3  14.60s match=1.00
+   want: By nineteen ninety-one, it had grown to about seventy million dollars.
+   heard: By 1991, it had grown to about $70 million.
+OK   4  18.75s match=1.00
+   want: He put thirty-six million into a foundation for education, including schools for deaf students.
+   heard: He put 36 million into a foundation for education, including schools for deaf students.
+OK   5  24.79s match=1.00
+   want: One story, not a promise. One company is a big risk, and stocks fall. But he started small and kept going.
+   heard: One story, not a promise. One company is a big risk and stocks fall.  But he started small and kept going.
+OK   6  31.91s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block so anyone can own a fund of their own from $10.
+OK   7  36.52s match=1.00
+   want: Who's the quietest saver you know? Tell me below.
+   heard: Who's the quietest saver you know? Tell me below.
+OK   8  39.80s match=1.00
+   want: Comment Fund, and I'll send you the seven questions private banks ask on day one.
+   heard: comment fund and I'll send you the seven questions private banks ask on day one
+lines flagged: 0

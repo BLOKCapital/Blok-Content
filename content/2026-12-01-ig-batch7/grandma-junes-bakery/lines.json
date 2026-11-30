@@ -1,0 +1,47 @@
+[
+ {
+  "show": "Grandma June ran the bakery on Main Street for thirty years.",
+  "say": "Grandma June ran the bakery on Main Street for thirty years.",
+  "gap": 0.4
+ },
+ {
+  "show": "Every Saturday, she set aside the first $5 from the till.",
+  "say": "Every Saturday, she set aside the first five dollars from the till.",
+  "gap": 0.4
+ },
+ {
+  "show": "Before the rent. Before the flour. Five dollars, into a blue tin.",
+  "say": "Before the rent. Before the flour. Five dollars, into a blue tin.",
+  "gap": 0.4
+ },
+ {
+  "show": "She called it paying herself first.",
+  "say": "She called it paying herself first.",
+  "gap": 0.4
+ },
+ {
+  "show": "Nothing fancy. She just never skipped a Saturday.",
+  "say": "Nothing fancy. She just never skipped a Saturday.",
+  "gap": 0.4
+ },
+ {
+  "show": "A tin isn't a fund, and nothing's promised. Investments can go down. But she started with what she had.",
+  "say": "A tin isn't a fund, and nothing's promised. Investments can go down. But she started with what she had.",
+  "gap": 0.4
+ },
+ {
+  "show": "We're building BLOK so anyone can own a fund of their own, from $10.",
+  "say": "We're building Block so anyone can own a fund of their own, from ten dollars.",
+  "gap": 0.4
+ },
+ {
+  "show": "What did your grandparents save in? A tin, a bank, or a mattress? Tell me below.",
+  "say": "What did your grandparents save in? A tin, a bank, or a mattress? Tell me below.",
+  "gap": 0.4
+ },
+ {
+  "show": "Comment FUND and I'll send you the 7 questions private banks ask on day one.",
+  "say": "Comment Fund, and I'll send you the seven questions private banks ask on day one.",
+  "gap": 0
+ }
+]

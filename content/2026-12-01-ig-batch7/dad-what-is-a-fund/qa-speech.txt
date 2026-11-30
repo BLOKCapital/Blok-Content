@@ -1,0 +1,25 @@
+OK   0   0.25s match=1.00
+   want: POV: your dad just asked what a fund actually is. Save this for him.
+   heard: POV? Your dad just asked what a fund actually is. Save this for him.
+OK   1   5.23s match=1.00
+   want: One. A fund is a basket that often holds small pieces of many companies.
+   heard: 1. A fund is a basket that often holds small pieces of many companies.
+OK   2   9.89s match=1.00
+   want: Two. Someone sets the rules for what goes into the basket.
+   heard: 2. Someone sets the rules for what goes into the basket.
+OK   3  13.20s match=1.00
+   want: Three. Its value moves with what's inside. Up, and down.
+   heard: 3. Its value moves with what's inside, up and down.
+OK   4  17.57s match=1.00
+   want: So before any fund, ask what's inside, and who decides.
+   heard: So before any fund, ask what's inside and who decides.
+OK   5  21.54s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block so anyone can own a fund of their own from $10.
+OK   6  26.15s match=1.00
+   want: Who explained money to you first? Tell me below.
+   heard: Who explained money to you first? Tell me below.
+OK   7  29.24s match=1.00
+   want: Comment Fund, and I'll send you the seven questions private banks ask on day one.
+   heard: Comment fund and I'll send you the seven questions private banks ask on day one
+lines flagged: 0
