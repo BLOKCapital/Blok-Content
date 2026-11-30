@@ -67,7 +67,7 @@ Folder `content/2026-11-30-ig-batch6/`. Scripts, data and gate receipts: `hooks-
 | When (UTC) | ET / IST | Piece | md5 | Status |
 |---|---|---|---|---|
 | 2026-11-30 13:30 | 08:30 / 19:00 | `grandpas-friday-walk/grandpas-friday-walk.mp4` (papercraft) | 4a36d536919cd3f097b15d6681a548e0 | posted [DgXhJS0hvvw](https://www.instagram.com/reel/DgXhJS0hvvw/) |
-| 2026-11-30 19:30 | 14:30 / 01:00 | `jay-subscriptions/jay-subscriptions.mp4` | a8829bd4e7a51dfbf38927623e14980f | scheduled |
+| 2026-11-30 19:30 | 14:30 / 01:00 | `jay-subscriptions/jay-subscriptions.mp4` | a8829bd4e7a51dfbf38927623e14980f | posted [DgYKWQZuVNX](https://www.instagram.com/reel/DgYKWQZuVNX/) |
 | 2026-12-01 00:30 | 19:30 / 06:00 | `first-in-family-pov/first-in-family-pov.mp4` | 811debba3c54e243d3209158c101ca02 | scheduled |
 
 ## 2026-12-01 · Instagram Reels batch 7 (same standing approval)
