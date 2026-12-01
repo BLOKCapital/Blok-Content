@@ -163,3 +163,8 @@ Jay is fading: subscriptions 65 views at 7 h vs niece 124 at 6 h. Jay rests on D
 Checklist/"save this" POV failed (first-paycheck 121 views, 0 saves). Saves come only from stories (landline, Anne).
 Watch: First-in-family POV had 1 view at 2 h (every earlier reel had 25-100 by then). Possible distribution throttle (7 reels in 3 days on the same template) or just a delayed count; recheck at the Grandma June post.
 Changes for Dec 2: (1) no papercraft, no Jay; (2) A = grandparent then-vs-now dialogue (landline pattern, best saves/shares), B = sourced real person with a surprising detail in the hook (janitor/Anne pattern), C = playful POV with one visual metaphor (pizza) instead of a checklist; (3) new visuals per reel so the account doesn't look templated.
+
+### Dec 1, 13:30 UTC check (at Grandma June post)
+Throttle check: cleared. First-in-family POV is at 129 views / 38.3% skip / 8.4 s at 13 h, in line with the pack; the 1 view at 2 h was a delayed count.
+Updated: Jay subscriptions 127 / 36% skip / 9.7 s (recovered, best watch time this week); Grandpa's walk (papercraft) 116 / 40.2% / 7.8 s; first-paycheck 121; Anne 149 (1 save); Grandma's garden 159 (1 share); leftovers 115; Grandpa landline 184 (1 save, 1 share). Followers 440, flat.
+Read: everything converges to 115-185 views, so the hook is not yet breaking out of the follower-adjacent pool. Shares and saves remain near zero; the comment prompt has not produced comments. Keep Dec 2 plan; at the Dec 2 review consider Jay back (subscriptions recovered) and test a stronger first-second visual hook.
