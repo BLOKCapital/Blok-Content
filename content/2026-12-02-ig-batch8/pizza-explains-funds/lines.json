@@ -1,0 +1,47 @@
+[
+ {
+  "show": "POV: your little brother asks what a fund is, so you order a pizza.",
+  "say": "POV: your little brother asks what a fund is, so you order a pizza.",
+  "gap": 0.4
+ },
+ {
+  "show": "In a stock fund, each slice is a small piece of a different company.",
+  "say": "In a stock fund, each slice is a small piece of a different company.",
+  "gap": 0.4
+ },
+ {
+  "show": "You don't own the whole pizza. You share it with lots of people, so you get a bit of every slice.",
+  "say": "You don't own the whole pizza. You share it with lots of people, so you get a bit of every slice.",
+  "gap": 0.4
+ },
+ {
+  "show": "If one slice is bad, you still have the others.",
+  "say": "If one slice is bad, you still have the others.",
+  "gap": 0.4
+ },
+ {
+  "show": "But the whole pizza can still go cold. Funds can go down.",
+  "say": "But the whole pizza can still go cold. Funds can go down.",
+  "gap": 0.4
+ },
+ {
+  "show": "Then he asks who picks the toppings. Great question. Always ask who decides.",
+  "say": "Then he asks who picks the toppings. Great question. Always ask who decides.",
+  "gap": 0.4
+ },
+ {
+  "show": "We're building BLOK so anyone can own a fund of their own, from $10.",
+  "say": "We're building Block so anyone can own a fund of their own, from ten dollars.",
+  "gap": 0.4
+ },
+ {
+  "show": "How would you explain a fund to a kid? Tell me below.",
+  "say": "How would you explain a fund, to a kid? Tell me below.",
+  "gap": 0.4
+ },
+ {
+  "show": "Comment FUND and I'll send you the 7 questions private banks ask on day one.",
+  "say": "Comment Fund, and I'll send you the seven questions private banks ask on day one.",
+  "gap": 0
+ }
+]

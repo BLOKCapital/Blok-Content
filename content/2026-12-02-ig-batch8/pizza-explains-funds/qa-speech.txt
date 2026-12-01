@@ -1,0 +1,28 @@
+OK   0   0.25s match=0.87
+   want: POV: your little brother asks what a fund is, so you order a pizza.
+   heard: P.O.V. Your little brother asks what a fund is, so you order a pizza.
+OK   1   5.17s match=1.00
+   want: In a stock fund, each slice is a small piece of a different company.
+   heard: In a stock fund, each slice is a small piece of a different company.
+OK   2   9.25s match=1.00
+   want: You don't own the whole pizza. You share it with lots of people, so you get a bit of every slice.
+   heard: You don't own the whole pizza. You share it with lots of people so you get a bit of every slice.
+OK   3  14.63s match=1.00
+   want: If one slice is bad, you still have the others.
+   heard: If one slice is bad, you still have the others.
+OK   4  17.79s match=1.00
+   want: But the whole pizza can still go cold. Funds can go down.
+   heard: but the whole pizza can still go cold. Funds can go down.
+OK   5  21.85s match=1.00
+   want: Then he asks who picks the toppings. Great question. Always ask who decides.
+   heard: Then he asks who picks the toppings. Great question. Always ask who decides.
+OK   6  26.56s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block, so anyone can own a fund of their own, from $10.
+OK   7  31.16s match=1.00
+   want: How would you explain a fund, to a kid? Tell me below.
+   heard: How would you explain a fund to a kid? Tell me below.
+OK   8  34.35s match=1.00
+   want: Comment Fund, and I'll send you the seven questions private banks ask on day one.
+   heard: Comment fund and I'll send you the seven questions private banks ask on day one
+lines flagged: 0

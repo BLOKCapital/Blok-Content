@@ -1,0 +1,52 @@
+[
+ {
+  "show": "Grandma kept her savings in an envelope behind the kitchen clock.",
+  "say": "Grandma kept her savings in an envelope behind the kitchen clock.",
+  "gap": 0.4
+ },
+ {
+  "show": "Every payday, a few bills went in. Nobody else knew it was there.",
+  "say": "Every payday, a few bills went in. Nobody else knew it was there.",
+  "gap": 0.4
+ },
+ {
+  "show": "Last week she asked where I keep mine.",
+  "say": "Last week she asked where I keep mine.",
+  "gap": 0.4
+ },
+ {
+  "show": "I said, \"In a fund. Small pieces of lots of companies.\"",
+  "say": "I said, \"In a fund. Small pieces of lots of companies.\"",
+  "gap": 0.4
+ },
+ {
+  "show": "She asked, \"Can you see them?\" I said, \"Yes. Funds publish a list of what they hold.\"",
+  "say": "She asked, \"Can you see them?\" I said, \"Yes. Funds publish a list of what they hold.\"",
+  "gap": 0.4
+ },
+ {
+  "show": "She said, \"Mine never grew.\" I said, \"Mine can shrink, too.\"",
+  "say": "She said, \"Mine never grew.\" I said, \"Mine can shrink, too.\"",
+  "gap": 0.4
+ },
+ {
+  "show": "She laughed and said, \"Then keep a little in the clock.\"",
+  "say": "She laughed and said, \"Then keep a little in the clock.\"",
+  "gap": 0.4
+ },
+ {
+  "show": "We're building BLOK so anyone can own a fund of their own, from $10.",
+  "say": "We're building Block so anyone can own a fund of their own, from ten dollars.",
+  "gap": 0.4
+ },
+ {
+  "show": "Where did your grandparents hide their savings? Tell me below.",
+  "say": "Where did your grandparents hide their savings? Tell me below.",
+  "gap": 0.4
+ },
+ {
+  "show": "Comment FUND and I'll send you the 7 questions private banks ask on day one.",
+  "say": "Comment Fund, and I'll send you the seven questions private banks ask on day one.",
+  "gap": 0
+ }
+]

@@ -78,3 +78,12 @@ Folder `content/2026-12-01-ig-batch7/`. Scripts, data and gate receipts: `hooks-
 | 2026-12-01 13:30 | 08:30 / 19:00 | `grandma-junes-bakery/grandma-junes-bakery.mp4` (papercraft) | eb481ed000d5fc716967af8acde698d7 | scheduled |
 | 2026-12-01 19:30 | 14:30 / 01:00 | `theodore-johnson/theodore-johnson.mp4` | 9772fe30316e5bd63b473c3a0e13dba9 | scheduled |
 | 2026-12-02 00:30 | 19:30 / 06:00 | `dad-what-is-a-fund/dad-what-is-a-fund.mp4` | ecde73d17acd5e2020629f52e549345f | scheduled |
+
+## 2026-12-02 · Instagram Reels batch 8 (same standing approval)
+Folder `content/2026-12-02-ig-batch8/`. Scripts, gate receipts and QA: `hooks-and-scripts.md`.
+
+| When (UTC) | ET / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-12-02 13:30 | 08:30 / 19:00 | `alan-naiman/alan-naiman.mp4` | afa2f2f8df48ac841f6e46cb3cd00ebe | scheduled |
+| 2026-12-02 19:30 | 14:30 / 01:00 | `grandmas-envelope/grandmas-envelope.mp4` | 757757c9233884c936c2a600bd243679 | scheduled |
+| 2026-12-03 00:30 | 19:30 / 06:00 | `pizza-explains-funds/pizza-explains-funds.mp4` | 0c809b476bf62d9742279de889829502 | scheduled |

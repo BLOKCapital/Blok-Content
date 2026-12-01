@@ -141,3 +141,25 @@ Changes for Dec 1: (1) slot B is another sourced real-person story with a dollar
 Nov 30 13:31 UTC stats: Grandma's garden (papercraft) at 24 h: 157 views, 46.9% skip, 7.1 s avg watch, 0 saves, 1 share. Final verdict: mid-pack on views, worse than the flat real-person reels on skip (35-41%) and watch time (10-13 s). Anne Scheiber at 18 h: 143 views, 39.8% skip, 10.2 s, 1 save (holds as our best Nov 29 reel). First-paycheck checklist at 13 h: 119 views, 50% skip (the 26% early skip did not hold), 0 saves: the save test failed. Read: "Save this" alone doesn't earn saves; the only 2 saves came from stories (Grandpa landline, Anne). Grandpa's Friday walk (second papercraft) published 13:31 UTC, https://www.instagram.com/reel/DgXhJS0hvvw/.
 Nov 30 19:31 UTC stats: Grandpa's Friday walk (papercraft #2, 6 h) 114 views, 40.0% skip, 7.8 s avg watch, 0 saves; skip is better than Grandma's garden (46.9%) and in the real-person range, views slightly behind at the same age. Anne Scheiber (24 h, final) 147 views, 38.6% skip, 10.2 s, 1 save. First-paycheck checklist (19 h, final) 120 views, 50.5% skip, 0 saves. Jay subscriptions published 19:31 UTC, https://www.instagram.com/reel/DgYKWQZuVNX/.
 Dec 1 00:31 UTC stats: Grandpa's Friday walk (11 h) 114 views (flat since 6 h), 40.0% skip, 7.8 s, 0 saves. Jay subscriptions (5 h) 63 views, 46.2% skip, 7.6 s: slow start, below the Jay niece version (124 at 6 h). First-in-family POV published 00:31 UTC, https://www.instagram.com/reel/DgYsmcaOxZQ/.
+
+## 2026-12-01 daily review (02:14 UTC)
+| Reel | Age | Views | Skip | Avg watch | L/C/Sh/Saves |
+|---|---|---|---|---|---|
+| Janitor (Read P3) | 4.3 d | 214 | 35.5% | 11.3 s | 2/0/0/0 |
+| Grandpa's landline | 55 h | 184 | 52.7% | 8.7 s | 1/0/1/1 |
+| Thanksgiving advice POV | 4 d | 172 | 37.8% | 13.5 s | 2/0/0/0 |
+| Grandma's garden (papercraft) | 37 h | 158 | 48.6% | 7.0 s | 1/0/1/0 |
+| Sylvia Bloom | 79 h | 151 | 41% | 7.1 s | 2/0/0/0 |
+| Anne Scheiber | 31 h | 147 | 38.6% | 10.2 s | 3/0/0/1 |
+| Jay's niece 401k | 61 h | 128 | 39.2% | 8.3 s | 3/0/0/0 |
+| First-paycheck checklist | 26 h | 121 | 50.9% | 7.7 s | 2/0/0/0 |
+| Leftovers POV | 50 h | 115 | 52.3% | 7.0 s | 1/0/0/0 |
+| Grandpa's Friday walk (papercraft) | 13 h | 114 | 40% | 7.8 s | 1/0/0/0 |
+| Jay subscriptions | 7 h | 65 | 46.3% | 7.5 s | 1/0/0/0 |
+| First-in-family POV | 2 h | 1 | – | 3.9 s | 0 |
+Followers 440 (flat 7 days). Comments 0 since Nov 26.
+Papercraft verdict (2 tests): Grandma's garden 158 views / 48.6% skip / 7.0 s; Grandpa's walk 114 / 40% / 7.8 s at 13 h (flat since 6 h). Neither beat the flat real-person reels on views or watch time. Decision: papercraft drops to every other day (Grandma June posts Dec 1; next one Dec 3), not every day.
+Jay is fading: subscriptions 65 views at 7 h vs niece 124 at 6 h. Jay rests on Dec 2.
+Checklist/"save this" POV failed (first-paycheck 121 views, 0 saves). Saves come only from stories (landline, Anne).
+Watch: First-in-family POV had 1 view at 2 h (every earlier reel had 25-100 by then). Possible distribution throttle (7 reels in 3 days on the same template) or just a delayed count; recheck at the Grandma June post.
+Changes for Dec 2: (1) no papercraft, no Jay; (2) A = grandparent then-vs-now dialogue (landline pattern, best saves/shares), B = sourced real person with a surprising detail in the hook (janitor/Anne pattern), C = playful POV with one visual metaphor (pizza) instead of a checklist; (3) new visuals per reel so the account doesn't look templated.

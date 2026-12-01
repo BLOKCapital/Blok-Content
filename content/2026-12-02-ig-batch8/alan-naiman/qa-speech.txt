@@ -1,0 +1,28 @@
+OK   0   0.25s match=1.00
+   want: He wore shoes held together with duct tape. He left millions to children's charities.
+   heard: He wore shoes held together with duct tape.  He left millions to children's charities.
+BAD  1   5.71s match=0.78
+   want: Alan Naiman was a social worker in Washington state.
+   heard: Allen Nyman was a social worker in Washington state.
+OK   2   9.08s match=1.00
+   want: He drove beat-up cars, ate at fast-food places, and bought his clothes at the grocery store.
+   heard: He drove beat-up cars, ate at fast-food places, and bought his clothes at the grocery store.
+OK   3  14.11s match=1.00
+   want: He worked extra jobs, saved, invested, and also inherited millions from his parents.
+   heard: He worked extra jobs, saved, invested, and also inherited millions from his parents.
+OK   4  19.52s match=1.00
+   want: When he died in twenty eighteen, his friends were stunned. Most of his eleven million dollar estate went to children's charities.
+   heard: When he died in 2018, his friends were stunned.  Most of his $11 million estate went to children's charities.
+OK   5  26.86s match=1.00
+   want: One story, not a promise. Investments can fall. But quiet habits can go a long way.
+   heard: One story, not a promise, investments can fall, but quiet habits can go a long way.
+OK   6  32.39s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block, so anyone can own a fund of their own, from $10.
+OK   7  36.99s match=0.86
+   want: Who's the most generous person you know? Tell me below.
+   heard: Who is the most generous person you know? Tell me below.
+OK   8  40.33s match=1.00
+   want: Comment Fund, and I'll send you the seven questions private banks ask on day one.
+   heard: comment fund and I'll send you the seven questions private banks ask on day one
+lines flagged: 1
