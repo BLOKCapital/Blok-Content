@@ -168,3 +168,7 @@ Changes for Dec 2: (1) no papercraft, no Jay; (2) A = grandparent then-vs-now di
 Throttle check: cleared. First-in-family POV is at 129 views / 38.3% skip / 8.4 s at 13 h, in line with the pack; the 1 view at 2 h was a delayed count.
 Updated: Jay subscriptions 127 / 36% skip / 9.7 s (recovered, best watch time this week); Grandpa's walk (papercraft) 116 / 40.2% / 7.8 s; first-paycheck 121; Anne 149 (1 save); Grandma's garden 159 (1 share); leftovers 115; Grandpa landline 184 (1 save, 1 share). Followers 440, flat.
 Read: everything converges to 115-185 views, so the hook is not yet breaking out of the follower-adjacent pool. Shares and saves remain near zero; the comment prompt has not produced comments. Keep Dec 2 plan; at the Dec 2 review consider Jay back (subscriptions recovered) and test a stronger first-second visual hook.
+
+### Dec 1, 19:30 UTC check (at Theodore Johnson post)
+Grandma June's bakery (3rd papercraft) at 6 h: 116 views / 101 reach / 59.6% skip (worst this week) / 6.7 s avg watch / 0 likes. First-in-family now 130 / 37.9%.
+Read: papercraft keeps losing the first second (59.6% skip vs 36-52% for flat motion). Proposal for the Dec 2 review: pause papercraft unless a new opening (person on screen in frame 1, hook text over it) is tested, rather than running it every other day as-is.
