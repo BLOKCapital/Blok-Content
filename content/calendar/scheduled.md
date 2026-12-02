@@ -77,7 +77,7 @@ Folder `content/2026-12-01-ig-batch7/`. Scripts, data and gate receipts: `hooks-
 |---|---|---|---|---|
 | 2026-12-01 13:30 | 08:30 / 19:00 | `grandma-junes-bakery/grandma-junes-bakery.mp4` (papercraft) | eb481ed000d5fc716967af8acde698d7 | posted [DgaF2sxq_j-](https://www.instagram.com/reel/DgaF2sxq_j-/) |
 | 2026-12-01 19:30 | 14:30 / 01:00 | `theodore-johnson/theodore-johnson.mp4` | 9772fe30316e5bd63b473c3a0e13dba9 | posted [DgavL6_BSVX](https://www.instagram.com/reel/DgavL6_BSVX/) |
-| 2026-12-02 00:30 | 19:30 / 06:00 | `dad-what-is-a-fund/dad-what-is-a-fund.mp4` | ecde73d17acd5e2020629f52e549345f | scheduled |
+| 2026-12-02 00:30 | 19:30 / 06:00 | `dad-what-is-a-fund/dad-what-is-a-fund.mp4` | ecde73d17acd5e2020629f52e549345f | posted [DgbRXx-NSa1](https://www.instagram.com/reel/DgbRXx-NSa1/) |
 
 ## 2026-12-02 · Instagram Reels batch 8 (same standing approval)
 Folder `content/2026-12-02-ig-batch8/`. Scripts, gate receipts and QA: `hooks-and-scripts.md`.

@@ -172,3 +172,6 @@ Read: everything converges to 115-185 views, so the hook is not yet breaking out
 ### Dec 1, 19:30 UTC check (at Theodore Johnson post)
 Grandma June's bakery (3rd papercraft) at 6 h: 116 views / 101 reach / 59.6% skip (worst this week) / 6.7 s avg watch / 0 likes. First-in-family now 130 / 37.9%.
 Read: papercraft keeps losing the first second (59.6% skip vs 36-52% for flat motion). Proposal for the Dec 2 review: pause papercraft unless a new opening (person on screen in frame 1, hook text over it) is tested, rather than running it every other day as-is.
+
+### Dec 2, 00:30 UTC check (at Dad fund POV post)
+Grandma June's bakery (papercraft) at 11 h: 116 views / 59.6% skip / 0 likes, no growth since 6 h. Theodore Johnson at 5 h: 14 views / 54.5% skip (same slow-count pattern first-in-family showed; judge at 18-24 h). First-paycheck (save test 1) final: 121 views, 0 saves. Dad fund POV is save test 2; compare saves at the Dec 2 review.
