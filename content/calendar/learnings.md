@@ -202,3 +202,6 @@ Changes for Dec 3 (one variable: length):
 ### Dec 2, 13:30 UTC check (at Alan Naiman post)
 Theodore Johnson at 18 h: 43 views / 36 reach / 61.1% skip / 6.7 s / 2 likes / 1 save. Dad fund POV (save test 2) at 13 h: 54 views / 51.1% skip / 4.8 s / 3 likes / 0 saves. Grandma June final-ish 116 / 59.6%. First-in-family 133 / 38.7%.
 Read: the last two reels are the first non-broken ones below ~100 views since Nov 27, and both have high skip. Real-person stories are no longer an automatic win (Theodore 43 vs janitor 214): the "never earned more than $X, left $Y million" hook has now been used 4 times and may be wearing out with the same audience. "Save this" checklist: 2 tests, 0 saves; drop it. Dec 3 short-format batch is the next test; if short reels also land under 100, the next lever is a new hook family (not frugal-millionaire, not "save this").
+
+### Dec 2, 19:30 UTC check (at Grandma's envelope post)
+Alan Naiman at 6 h: 72 views / 47.8% skip / 4.9 s avg watch / 0 likes. Theodore flat at 43 (24 h). Dad POV 60 at 19 h. Three reels in a row now under 100 views; avg watch has dropped to ~5 s. Distribution is shrinking, not just plateauing. Tonight's review decides whether the short-format batch (Dec 3, already scheduled) is enough or a bigger reset is needed.

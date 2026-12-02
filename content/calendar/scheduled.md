@@ -85,7 +85,7 @@ Folder `content/2026-12-02-ig-batch8/`. Scripts, gate receipts and QA: `hooks-an
 | When (UTC) | ET / IST | Piece | md5 | Status |
 |---|---|---|---|---|
 | 2026-12-02 13:30 | 08:30 / 19:00 | `alan-naiman/alan-naiman.mp4` | afa2f2f8df48ac841f6e46cb3cd00ebe | posted [DgcqrIrv6kF](https://www.instagram.com/reel/DgcqrIrv6kF/) |
-| 2026-12-02 19:30 | 14:30 / 01:00 | `grandmas-envelope/grandmas-envelope.mp4` | 757757c9233884c936c2a600bd243679 | scheduled |
+| 2026-12-02 19:30 | 14:30 / 01:00 | `grandmas-envelope/grandmas-envelope.mp4` | 757757c9233884c936c2a600bd243679 | posted [DgdT7NMh4d2](https://www.instagram.com/reel/DgdT7NMh4d2/) |
 | 2026-12-03 00:30 | 19:30 / 06:00 | `pizza-explains-funds/pizza-explains-funds.mp4` | 0c809b476bf62d9742279de889829502 | scheduled |
 
 ## 2026-12-03 · Instagram Reels batch 9 (same standing approval) · short-format test
