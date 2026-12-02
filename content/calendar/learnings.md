@@ -198,3 +198,7 @@ What the data says now (21 reels since Nov 25):
 Changes for Dec 3 (one variable: length):
 (1) **Short format test: 20-26 s reels** (hook, 3-4 lines, BLOK line, question). Spoken FUND CTA dropped from the video (stays in the caption). Target: avg watch >= 10 s and skip <= 40%, i.e. completion > 40%.
 (2) No papercraft. Slots: A Jay (everyday story), B real person (sourced), C grandparent POV with one visual metaphor.
+
+### Dec 2, 13:30 UTC check (at Alan Naiman post)
+Theodore Johnson at 18 h: 43 views / 36 reach / 61.1% skip / 6.7 s / 2 likes / 1 save. Dad fund POV (save test 2) at 13 h: 54 views / 51.1% skip / 4.8 s / 3 likes / 0 saves. Grandma June final-ish 116 / 59.6%. First-in-family 133 / 38.7%.
+Read: the last two reels are the first non-broken ones below ~100 views since Nov 27, and both have high skip. Real-person stories are no longer an automatic win (Theodore 43 vs janitor 214): the "never earned more than $X, left $Y million" hook has now been used 4 times and may be wearing out with the same audience. "Save this" checklist: 2 tests, 0 saves; drop it. Dec 3 short-format batch is the next test; if short reels also land under 100, the next lever is a new hook family (not frugal-millionaire, not "save this").
