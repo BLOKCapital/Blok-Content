@@ -1,0 +1,19 @@
+OK   0   0.25s match=1.00
+   want: Jay's mom asked him one question at dinner: "What's actually in your retirement fund?"
+   heard: Jay's mom asked him one question at dinner,  what's actually in your retirement fund?
+OK   1   5.05s match=1.00
+   want: He had no idea. He'd never looked.
+   heard: He had no idea. He'd never looked.
+OK   2   7.92s match=1.00
+   want: So he checked. Most funds publish a list of what they hold.
+   heard: So, he checked.  Most funds publish a list of what they hold.
+OK   3  12.10s match=1.00
+   want: Ten minutes later, he could name its ten biggest holdings.
+   heard: Ten minutes later, he could name its ten biggest holdings.
+OK   4  15.83s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block so anyone can own a fund of their own from $10.
+OK   5  20.25s match=1.00
+   want: Do you know what's inside yours? Tell me below.
+   heard: Do you know what's inside yours? Tell me below.
+lines flagged: 0

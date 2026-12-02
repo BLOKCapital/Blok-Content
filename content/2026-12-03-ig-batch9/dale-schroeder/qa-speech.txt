@@ -1,0 +1,25 @@
+OK   0   0.25s match=1.00
+   want: He owned two pairs of jeans. One was for church.
+   heard: He owned two pairs of jeans. One was for church.
+OK   1   3.70s match=1.00
+   want: Dale Schroeder was a carpenter in Iowa. He worked at the same company for sixty-seven years.
+   heard: Dale Schroeder was a carpenter in Iowa. He worked at the same company for 67 years.
+OK   2   8.99s match=1.00
+   want: He never married and had no kids. He lived simply and saved.
+   heard: He never married and had no kids.  He lived simply and saved.
+OK   3  13.63s match=1.00
+   want: When he died, he left almost three million dollars to send kids from small-town Iowa to college.
+   heard: When he died, he left almost $3 million to send kids from small-town Iowa to college.
+OK   4  19.33s match=1.00
+   want: Thirty-three strangers went to college on his money. They call themselves Dale's Kids.
+   heard: Thirty-three strangers went to college on his money. They call themselves Dale's Kids.
+OK   5  24.64s match=1.00
+   want: That was decades of saving, not a promise. Investing can lose money.
+   heard: That was decades of saving, not a promise.  Investing can lose money.
+OK   6  29.03s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block, so anyone can own a fund of their own from $10.
+OK   7  33.63s match=1.00
+   want: Who paid it forward in your life? Tell me below.
+   heard: Who paid it forward in your life? Tell me below.
+lines flagged: 0

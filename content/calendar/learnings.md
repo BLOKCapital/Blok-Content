@@ -175,3 +175,26 @@ Read: papercraft keeps losing the first second (59.6% skip vs 36-52% for flat mo
 
 ### Dec 2, 00:30 UTC check (at Dad fund POV post)
 Grandma June's bakery (papercraft) at 11 h: 116 views / 59.6% skip / 0 likes, no growth since 6 h. Theodore Johnson at 5 h: 14 views / 54.5% skip (same slow-count pattern first-in-family showed; judge at 18-24 h). First-paycheck (save test 1) final: 121 views, 0 saves. Dad fund POV is save test 2; compare saves at the Dec 2 review.
+
+## Dec 2 daily review (02:14 UTC) · judged at 18-24 h+
+| Reel | Age | Views | Reach | Skip | Avg watch | Likes/Sh/Sv |
+|---|---|---|---|---|---|---|
+| First-in-family POV | 26 h | 133 | 119 | 38.7% | 8.4 s | 1/0/0 |
+| Jay subscriptions | 31 h | 127 | 108 | 36.0% | 9.7 s | 2/0/0 |
+| Grandpa's Friday walk (papercraft) | 37 h | 116 | 107 | 40.2% | 7.8 s | 2/0/0 |
+| First-paycheck checklist POV | 50 h | 121 | 110 | 50.9% | 7.7 s | 2/0/0 |
+| Grandma June's bakery (papercraft) | 13 h | 116 | 101 | 59.6% | 6.7 s | 0/0/0 |
+| Theodore Johnson | 7 h | 15 | 12 | 50% | 8.3 s | 0/0/0 (too early) |
+| Dad fund POV | 2 h | 3 | - | - | - | too early |
+Followers: 440 (flat for 5 days). All-time best: janitor 214 / 35.5% skip / 11.3 s.
+
+What the data says now (21 reels since Nov 25):
+1. **Ceiling, not a hook problem.** Since Nov 27 every reel that isn't broken lands at 115-185 views. Views are capped by distribution to the follower-adjacent pool; nothing is crossing into wider Reels traffic. Shares (3 total) and saves (3 total) are the signals that would unlock it and they're near zero.
+2. **Watch time is ~8 s on 40-48 s reels**, i.e. most viewers see under 20% of each reel. Completion rate is the lever we haven't touched: every reel has been 40-50 s since Nov 25.
+3. **Papercraft: stop.** 3 tests: 159 / 116 / 116 views; the bakery reel had the week's worst skip rate (59.6%) and 0 likes. Flat cartoon with a person on screen in frame 1 beats it. Papercraft is paused until a new format idea gives a reason to retest.
+4. **Comment CTA isn't working.** "Comment FUND" has produced 0 comments across ~20 reels and costs ~5 s at the end. Questions ("tell me below") have also produced 0.
+5. Jay recovered (subscriptions 127 with the best skip rate of the week), so Jay comes back.
+
+Changes for Dec 3 (one variable: length):
+(1) **Short format test: 20-26 s reels** (hook, 3-4 lines, BLOK line, question). Spoken FUND CTA dropped from the video (stays in the caption). Target: avg watch >= 10 s and skip <= 40%, i.e. completion > 40%.
+(2) No papercraft. Slots: A Jay (everyday story), B real person (sourced), C grandparent POV with one visual metaphor.

@@ -87,3 +87,12 @@ Folder `content/2026-12-02-ig-batch8/`. Scripts, gate receipts and QA: `hooks-an
 | 2026-12-02 13:30 | 08:30 / 19:00 | `alan-naiman/alan-naiman.mp4` | afa2f2f8df48ac841f6e46cb3cd00ebe | scheduled |
 | 2026-12-02 19:30 | 14:30 / 01:00 | `grandmas-envelope/grandmas-envelope.mp4` | 757757c9233884c936c2a600bd243679 | scheduled |
 | 2026-12-03 00:30 | 19:30 / 06:00 | `pizza-explains-funds/pizza-explains-funds.mp4` | 0c809b476bf62d9742279de889829502 | scheduled |
+
+## 2026-12-03 · Instagram Reels batch 9 (same standing approval) · short-format test
+Folder `content/2026-12-03-ig-batch9/`. Scripts, gate receipts and QA: `hooks-and-scripts.md`.
+
+| When (UTC) | ET / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-12-03 13:30 | 08:30 / 19:00 | `jays-mom-asks/jays-mom-asks.mp4` (26 s) | 842ad864cb53ec730455243ea86d3960 | scheduled |
+| 2026-12-03 19:30 | 14:30 / 01:00 | `dale-schroeder/dale-schroeder.mp4` (39 s) | 59e6e8230146aaace0a0cf3f5ab66a32 | scheduled |
+| 2026-12-04 00:30 | 19:30 / 06:00 | `grandma-eggs-pov/grandma-eggs-pov.mp4` (29 s) | e812e09986a96b4fbb6d43c6fafffec5 | scheduled |
