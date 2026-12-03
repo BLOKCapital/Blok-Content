@@ -40,7 +40,7 @@ clients. Throughout, **the user's keys and assets never leave their own wallet.*
 ### The three audiences
 | Audience | What they want | What BLOK gives them |
 |---|---|---|
-| **Investors / Garden Owners** | Grow crypto without babysitting charts, without handing over keys, without minimums | Gardens, curated Indices, self-custody, gasless txs, no KYC at protocol layer, deposit from 10 USDC |
+| **Investors / Garden Owners** | Grow crypto without babysitting charts, without handing over keys, without minimums | Gardens, curated Indices, self-custody, gasless txs, no KYC at protocol layer, no minimum deposit |
 | **Gardeners (managers)** | Publish strategies, take clients, build a verifiable track record | On-chain strategy publishing; reputation recorded in a soulbound (ERC-5484) badge. *Status: coming soon* |
 | **Builders (devs)** | Compose with / extend the protocol | Open-source MIT contracts, EIP-2535 Diamond architecture, facets, integrations |
 
@@ -65,7 +65,7 @@ clients. Throughout, **the user's keys and assets never leave their own wallet.*
 1. Sign in with Google → smart wallet created (no seed phrase to scribble down).
 2. Optional referral code → soulbound pass minted.
 3. Create a Garden in a collection.
-4. Fund it (from as little as **10 USDC**).
+4. Fund it (any amount; there is **no minimum**).
 5. Choose: connect an **Index** (auto) or go **Self-managed** (manual).
 6. Track portfolio value, P&L, allocation, rebalancing history in the app.
 7. Vote in the DAO tab with BLOKC.
@@ -74,7 +74,7 @@ clients. Throughout, **the user's keys and assets never leave their own wallet.*
 - Chain: **Arbitrum One** today. Cross-chain Gardens (Arbitrum, Base, others) are a **roadmap** item (Q4 2027 target).
 - **Self-custody:** "Your keys, always." No one, including Gardeners and BLOK, can withdraw your funds.
 - **Gasless** transactions today; **no platform fees currently** (future fees set by DAO vote).
-- **No minimums** (10 USDC), **no geographic restrictions**, **no KYC at protocol layer**, withdraw anytime.
+- **No minimum** deposit at all (never quote "$10" or "10 USDC" as a floor; Sheetal, 3 Dec 2026), **no geographic restrictions**, **no KYC at protocol layer**, withdraw anytime.
 - **Everything on-chain:** every position and transaction is verifiable.
 - **Open source:** MIT-licensed contracts, EIP-2535 Diamond pattern.
 - **Integrations / ecosystem:** Uniswap, Camelot, GMX, Aave, Pendle, Chainlink oracles,

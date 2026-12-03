@@ -63,6 +63,11 @@ Hook → Point 1 → Point 2 → Point 3 → CTA, brand colours only, and **musi
 - Stories expire in 24h. Link/mention stickers can't be added via API (the user adds them in the app).
 
 ## 5. Reel: AI voiceover + motion graphics (no filming, no paid credits)
+
+> **Default video style from 3 Dec 2026 (Sheetal):** stickman 3D story reels, built with the code engine in the shared
+> folder at `content/2026-12-04-stickman-gold-vault/engine/` (see its README.md). The older motion-graphics reels below
+> stopped working; use them only if Sheetal asks. Topics: study what competitors and trending reels in our niche are doing
+> and borrow the structure, not the words. BLOK has no minimum, so never pitch a "$10 fund".
 Folder: `content/ugc-videos/YYYY-MM-DD-slug/` (or `content/short-form/...`) with `brief.md`, `build/`.
 
 1. **Script**: `build/script.txt`, one beat per line, written how people talk ("And then... it just waits.",
