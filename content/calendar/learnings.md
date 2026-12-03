@@ -240,3 +240,16 @@ Changes for Dec 4:
 | Dad fund POV | ~42 h | 69 | 61 | 3 | 0 | 4.3 s | 54.8% |
 
 Followers 440 (flat). Alan (named real person, surprising fact) is still the best of batch 8 and the only one under 45% skip. Envelope stalled at 14 views: emotional family setup without a stranger-fact hook did not get past the first test audience. Pizza has the best avg watch (8.5 s) but tiny distribution so far; judge at 24 h. Jay's mom asks (26 s short format) is live; judge at the Dec 4 review against the targets (avg watch ≥10 s, skip ≤40%).
+
+## Dec 3 19:30 UTC check (Dale Schroeder posted)
+
+| Reel | Age | Views | Reach | Avg watch | Skip |
+|---|---|---|---|---|---|
+| Jay's mom asks (26 s short test) | 6 h | 27 | 23 | 3.7 s | 58.3% |
+| Pizza POV | 19 h | 18 | 16 | 7.1 s | 68.8% |
+| Grandma's envelope | 24 h | 15 | 15 | 5.4 s | 64.3% |
+| Alan Naiman | 30 h | 110 | 105 | 6.0 s | 44.7% |
+
+Early read on the short format: Jay's mom asks is weak so far (3.7 s avg watch, 58% skip, well short of the ≥10 s / ≤40% targets). Shorter length alone isn't fixing the first-second drop; the hook (a dinner-table question) didn't stop the scroll. Envelope and pizza settled at 15-18 views, the lowest of the run. Alan (named stranger + surprising fact) remains the only recent reel near target skip. Final short-format verdict at the Dec 4 review once Dale and Grandma eggs have 6+ hours.
+
+Pending format tests outside the cartoon template: Money Machines #1 pixel reel (Dec 4 13:30 UTC) and possibly the stickman 3D "vault" reel (if Sheetal approves; proposed slot Dec 5 19:30 UTC). Track each in its own section.
