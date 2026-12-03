@@ -228,3 +228,15 @@ Changes for Dec 4:
 (1) **New hook families, none used before:** a would-you-rather money puzzle (comment bait with a real answer), a history-of-funds origin story (1924, the first open-end fund), and a Grandma ranked-list POV.
 (2) **Look change:** new background palette per reel and no repeat of the BLOK door scene; BLOK line plays over the last story scene instead, so the reel doesn't end on the same shot as the last 25 reels.
 (3) Keep short format (20-30 s). Papercraft stays paused.
+
+## Dec 3 13:30 UTC check (Jay's mom asks posted)
+
+| Reel | Age | Views | Reach | Likes | Saves | Avg watch | Skip |
+|---|---|---|---|---|---|---|---|
+| Alan Naiman | ~24 h | 110 | 105 | 0 | 0 | 6.0 s | 44.7% |
+| Grandma's envelope | ~18 h | 14 | 14 | 0 | 0 | 5.8 s | 61.5% |
+| Pizza POV | ~13 h | 13 | 12 | 0 | 0 | 8.5 s | 66.7% |
+| Theodore Johnson | ~48 h | 44 | 37 | 2 | 1 | 6.6 s | 62.2% |
+| Dad fund POV | ~42 h | 69 | 61 | 3 | 0 | 4.3 s | 54.8% |
+
+Followers 440 (flat). Alan (named real person, surprising fact) is still the best of batch 8 and the only one under 45% skip. Envelope stalled at 14 views: emotional family setup without a stranger-fact hook did not get past the first test audience. Pizza has the best avg watch (8.5 s) but tiny distribution so far; judge at 24 h. Jay's mom asks (26 s short format) is live; judge at the Dec 4 review against the targets (avg watch ≥10 s, skip ≤40%).
