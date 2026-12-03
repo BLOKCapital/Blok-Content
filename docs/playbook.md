@@ -62,6 +62,18 @@ Hook → Point 1 → Point 2 → Point 3 → CTA, brand colours only, and **musi
 - Publish: `INSTAGRAM_POST_IG_USER_MEDIA` with `media_type:"STORIES"`, `image_file:{...s3key}` → publish.
 - Stories expire in 24h. Link/mention stickers can't be added via API (the user adds them in the app).
 
+## 4b. Reel style and topics (Sheetal, Dec 3 2026: overrides section 5's visual template)
+
+- **Default style:** "flat ink stickmen in a painted 3D world" story reels, built in three.js and rendered headless at
+  1080x1920 30 fps. Reference build and beat structure: `content/2026-12-04-stickman-gold-vault/` (brief.md, engine/).
+  Brooks Chatterbox voice and section 5's voice/QA pipeline still apply. The flat-cartoon template (Jay/Grandma/door),
+  papercraft and pixel styles are retired for Instagram.
+- **Topics:** research before writing: top recent reels from peer finance-education and investing-app accounts
+  (Composio Instagram business discovery, web search for trending finance Reels/formats). Adapt what works: keep
+  the structure and angle, rewrite every line, never copy, never reupload, never name competitors in content. Log
+  references in the batch's hooks-and-scripts.md.
+- **No minimum:** BLOK has no minimum deposit. Never say "from $10" / "$10 minimum"; use "no minimum" / anyone can start.
+
 ## 5. Reel: AI voiceover + motion graphics (no filming, no paid credits)
 Folder: `content/ugc-videos/YYYY-MM-DD-slug/` (or `content/short-form/...`) with `brief.md`, `build/`.
 

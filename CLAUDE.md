@@ -16,6 +16,13 @@ Read this file first in every session. For depth, go to `knowledge/` and `brand/
 > why on-chain finance is good, why an on-chain portfolio is great, and why it matters. **No crypto
 > vocabulary, visuals or token talk at all.** Every Instagram carousel, Reel and UGC video follows
 > `brand/instagram-strategy.md`.
+>
+> **Instagram Reels, standing rules from Sheetal (Dec 3, 2026):** (1) the default video style is the
+> "flat ink stickmen in a painted 3D world" story reel (`content/2026-12-04-stickman-gold-vault/`, engine in
+> `engine/`); the old flat-cartoon template, papercraft and pixel styles are retired. (2) Pick topics from what is
+> working on Instagram right now and from competitors' best reels; adapt their scripts and trends craftfully
+> (keep structure and angle, rewrite every line, never copy word for word, never name them). (3) BLOK has no
+> minimum: never say "from $10"; say "no minimum" / anyone can start.
 
 ---
 
@@ -40,7 +47,7 @@ clients. Throughout, **the user's keys and assets never leave their own wallet.*
 ### The three audiences
 | Audience | What they want | What BLOK gives them |
 |---|---|---|
-| **Investors / Garden Owners** | Grow crypto without babysitting charts, without handing over keys, without minimums | Gardens, curated Indices, self-custody, gasless txs, no KYC at protocol layer, deposit from 10 USDC |
+| **Investors / Garden Owners** | Grow crypto without babysitting charts, without handing over keys, without minimums | Gardens, curated Indices, self-custody, gasless txs, no KYC at protocol layer, no minimum deposit |
 | **Gardeners (managers)** | Publish strategies, take clients, build a verifiable track record | On-chain strategy publishing; reputation recorded in a soulbound (ERC-5484) badge. *Status: coming soon* |
 | **Builders (devs)** | Compose with / extend the protocol | Open-source MIT contracts, EIP-2535 Diamond architecture, facets, integrations |
 
@@ -65,7 +72,7 @@ clients. Throughout, **the user's keys and assets never leave their own wallet.*
 1. Sign in with Google → smart wallet created (no seed phrase to scribble down).
 2. Optional referral code → soulbound pass minted.
 3. Create a Garden in a collection.
-4. Fund it (from as little as **10 USDC**).
+4. Fund it (**no minimum**; Sheetal, Dec 3 2026: even $10 isn't required).
 5. Choose: connect an **Index** (auto) or go **Self-managed** (manual).
 6. Track portfolio value, P&L, allocation, rebalancing history in the app.
 7. Vote in the DAO tab with BLOKC.
@@ -74,7 +81,7 @@ clients. Throughout, **the user's keys and assets never leave their own wallet.*
 - Chain: **Arbitrum One** today. Cross-chain Gardens (Arbitrum, Base, others) are a **roadmap** item (Q4 2027 target).
 - **Self-custody:** "Your keys, always." No one, including Gardeners and BLOK, can withdraw your funds.
 - **Gasless** transactions today; **no platform fees currently** (future fees set by DAO vote).
-- **No minimums** (10 USDC), **no geographic restrictions**, **no KYC at protocol layer**, withdraw anytime.
+- **No minimums** (none at all; never say "from $10"), **no geographic restrictions**, **no KYC at protocol layer**, withdraw anytime.
 - **Everything on-chain:** every position and transaction is verifiable.
 - **Open source:** MIT-licensed contracts, EIP-2535 Diamond pattern.
 - **Integrations / ecosystem:** Uniswap, Camelot, GMX, Aave, Pendle, Chainlink oracles,

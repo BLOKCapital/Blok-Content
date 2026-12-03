@@ -95,16 +95,16 @@ Folder `content/2026-12-03-ig-batch9/`. Scripts, gate receipts and QA: `hooks-an
 |---|---|---|---|---|
 | 2026-12-03 13:30 | 08:30 / 19:00 | `jays-mom-asks/jays-mom-asks.mp4` (26 s) | 842ad864cb53ec730455243ea86d3960 | posted [DgfPrgsMFHP](https://www.instagram.com/reel/DgfPrgsMFHP/) |
 | 2026-12-03 19:30 | 14:30 / 01:00 | `dale-schroeder/dale-schroeder.mp4` (39 s) | 59e6e8230146aaace0a0cf3f5ab66a32 | posted [Dgf4oanuds_](https://www.instagram.com/reel/Dgf4oanuds_/) |
-| 2026-12-04 00:30 | 19:30 / 06:00 | `grandma-eggs-pov/grandma-eggs-pov.mp4` (29 s) | e812e09986a96b4fbb6d43c6fafffec5 | scheduled |
+| 2026-12-04 00:30 | 19:30 / 06:00 | `grandma-eggs-pov/grandma-eggs-pov.mp4` (29 s) | e812e09986a96b4fbb6d43c6fafffec5 | cancelled (Sheetal Dec 3: old style retired) |
 
 ## 2026-12-04 · Instagram Reels batch 10 (same standing approval) · new hook families + new end scene
 Folder `content/2026-12-04-ig-batch10/`. Scripts, gate receipts and QA: `hooks-and-scripts.md`.
 
 | When (UTC) | ET / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-04 13:30 | 08:30 / 19:00 | `../2026-12-03-pixel-buy-button/money-machines-1-tap-buy.mp4` (34 s, pixel format, Sheetal-approved, cover 1.0 s) | b0b5b62854d62d1ea75bfcdb1970ba42 | scheduled |
-| 2026-12-04 19:30 | 14:30 / 01:00 | `edward-leffler-1924/edward-leffler-1924.mp4` (35 s) | 389e8e4452d2e3a462e583d0cb87446e | scheduled |
-| 2026-12-05 00:30 | 19:30 / 06:00 | `grandma-ranks-rules/grandma-ranks-rules.mp4` (25 s) | b54c97449f422345e6716ca3ced0b5b9 | scheduled |
-| 2026-12-05 13:30 | 08:30 / 19:00 | `jays-penny-puzzle/jays-penny-puzzle.mp4` (31 s, moved from Dec 4 13:30) | de94fb601b1f730254f7291eee5b41ab | scheduled |
+| 2026-12-04 13:30 | 08:30 / 19:00 | `../2026-12-03-pixel-buy-button/money-machines-1-tap-buy.mp4` (34 s, pixel format, Sheetal-approved, cover 1.0 s) | b0b5b62854d62d1ea75bfcdb1970ba42 | on hold (asking Sheetal: pixel style) |
+| 2026-12-04 19:30 | 14:30 / 01:00 | `edward-leffler-1924/edward-leffler-1924.mp4` (35 s) | 389e8e4452d2e3a462e583d0cb87446e | cancelled (Sheetal Dec 3: old style retired) |
+| 2026-12-05 00:30 | 19:30 / 06:00 | `grandma-ranks-rules/grandma-ranks-rules.mp4` (25 s) | b54c97449f422345e6716ca3ced0b5b9 | cancelled (Sheetal Dec 3: old style retired) |
+| 2026-12-05 13:30 | 08:30 / 19:00 | `jays-penny-puzzle/jays-penny-puzzle.mp4` (31 s, moved from Dec 4 13:30) | de94fb601b1f730254f7291eee5b41ab | cancelled (Sheetal Dec 3: old style retired) |
 
-Note for the Dec 4 daily review: Dec 5 13:30 is taken by the penny puzzle, so the Dec 5 batch needs only 2 new reels (19:30 and Dec 6 00:30).
+Dec 3 23:10 UTC: Sheetal retired the old styles. All queued old-style reels cancelled; from now on only stickman 3D story reels (see docs/playbook.md 4b). Dec 4 slots are open; the vault reel takes Dec 4 19:30 UTC if she approves it.

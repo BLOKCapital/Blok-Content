@@ -253,3 +253,7 @@ Followers 440 (flat). Alan (named real person, surprising fact) is still the bes
 Early read on the short format: Jay's mom asks is weak so far (3.7 s avg watch, 58% skip, well short of the ≥10 s / ≤40% targets). Shorter length alone isn't fixing the first-second drop; the hook (a dinner-table question) didn't stop the scroll. Envelope and pizza settled at 15-18 views, the lowest of the run. Alan (named stranger + surprising fact) remains the only recent reel near target skip. Final short-format verdict at the Dec 4 review once Dale and Grandma eggs have 6+ hours.
 
 Pending format tests outside the cartoon template: Money Machines #1 pixel reel (Dec 4 13:30 UTC) and possibly the stickman 3D "vault" reel (if Sheetal approves; proposed slot Dec 5 19:30 UTC). Track each in its own section.
+
+## Dec 3 23:10 UTC: direction change from Sheetal
+
+The flat-cartoon template isn't working (Dec 1-3 reels settle at 13-110 views, 4-7 s avg watch, 45-69% skip; followers flat at 440). Sheetal set new standing rules: stickman 3D story style is the default; topics come from what's working on Instagram and competitors' best reels, adapted craftfully; BLOK has no minimum, so no "$10" lines. Cancelled: Grandma eggs, Leffler, Grandma ranks, penny puzzle. Pixel Money Machines on hold. Old-template baseline to beat: best recent 110 views / 6.0 s / 44.7% skip (Alan Naiman).
