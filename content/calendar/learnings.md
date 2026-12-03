@@ -205,3 +205,6 @@ Read: the last two reels are the first non-broken ones below ~100 views since No
 
 ### Dec 2, 19:30 UTC check (at Grandma's envelope post)
 Alan Naiman at 6 h: 72 views / 47.8% skip / 4.9 s avg watch / 0 likes. Theodore flat at 43 (24 h). Dad POV 60 at 19 h. Three reels in a row now under 100 views; avg watch has dropped to ~5 s. Distribution is shrinking, not just plateauing. Tonight's review decides whether the short-format batch (Dec 3, already scheduled) is enough or a bigger reset is needed.
+
+### Dec 3, 00:30 UTC check (at pizza POV post)
+Alan Naiman at 11 h: 85 views / 46.8% skip / 5.8 s / 0 likes. Grandma's envelope at 5 h: 10 views / 66.7% skip (early, slow-count pattern again). Daily review at 02:13 UTC judges these.
