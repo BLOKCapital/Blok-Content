@@ -208,3 +208,23 @@ Alan Naiman at 6 h: 72 views / 47.8% skip / 4.9 s avg watch / 0 likes. Theodore 
 
 ### Dec 3, 00:30 UTC check (at pizza POV post)
 Alan Naiman at 11 h: 85 views / 46.8% skip / 5.8 s / 0 likes. Grandma's envelope at 5 h: 10 views / 66.7% skip (early, slow-count pattern again). Daily review at 02:13 UTC judges these.
+
+## Dec 3 daily review (02:13 UTC)
+| Reel | Age | Views | Reach | Skip | Avg watch | L/Sh/Sv |
+|---|---|---|---|---|---|---|
+| Theodore Johnson | 31 h | 43 | 36 | 61.1% | 6.7 s | 2/0/1 |
+| Dad fund POV (checklist) | 26 h | 68 | 61 | 54.1% | 4.3 s | 3/0/0 |
+| Alan Naiman | 13 h | 89 | 83 | 47.0% | 5.6 s | 0/0/0 |
+| Grandma's envelope | 7 h | 10 | 9 | 66.7% | 5.1 s | 0/0/0 (early) |
+| Pizza POV | 2 h | 5 | - | - | - | too early |
+Followers 440 (flat 6 days).
+
+Read:
+1. **Distribution is falling, not flat.** Nov 27-Dec 1 reels settled at 115-185; Dec 1-2 reels are settling at 43-89, and avg watch fell from ~8 s to ~5 s. Same voice, same cartoon template, same music, same end door, 3 a day for 9 days: the most likely cause is template fatigue (the same followers-adjacent pool sees near-identical reels and swipes faster, so Instagram shows each new one to fewer people).
+2. Story families are wearing out: "frugal person left millions" (5 uses) and "save this" checklists (2 uses, 0 saves) are retired.
+3. Short format (Dec 3 batch) hasn't posted yet, so no verdict.
+
+Changes for Dec 4:
+(1) **New hook families, none used before:** a would-you-rather money puzzle (comment bait with a real answer), a history-of-funds origin story (1924, the first open-end fund), and a Grandma ranked-list POV.
+(2) **Look change:** new background palette per reel and no repeat of the BLOK door scene; BLOK line plays over the last story scene instead, so the reel doesn't end on the same shot as the last 25 reels.
+(3) Keep short format (20-30 s). Papercraft stays paused.

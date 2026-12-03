@@ -1,0 +1,19 @@
+BAD  0   0.25s match=0.78
+   want: POV: Grandma ranks her top three money rules.
+   heard: P.O.V. Grandma ranks her top 3 money rules.
+OK   1   3.97s match=0.95
+   want: Number three: "Never lend money you can't wave goodbye to."
+   heard: 3. Never lend money you can't wave goodbye to.
+OK   2   7.56s match=1.00
+   want: Number two: "Don't buy what you can't explain to me."
+   heard: Number 2. Don't buy what you can't explain to me.
+OK   3  10.93s match=0.96
+   want: Number one: "Know who's holding your money, and ask to see it."
+   heard: 1. Know who's holding your money and ask to see it
+OK   4  15.15s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block so anyone can own a fund of their own from $10.
+OK   5  19.56s match=1.00
+   want: What's your grandma's number one rule? Tell me below.
+   heard: What's your grandma's number one rule? Tell me below.
+lines flagged: 1

@@ -1,0 +1,37 @@
+[
+ {
+  "show": "Jay's niece asked: \"A million dollars now, or a penny that doubles daily for 30 days?\"",
+  "say": "Jay's niece asked: \"A million dollars now, or a penny that doubles daily for thirty days?\"",
+  "gap": 0.4
+ },
+ {
+  "show": "He took the million. She laughed.",
+  "say": "He took the million. She laughed.",
+  "gap": 0.4
+ },
+ {
+  "show": "On day thirty, the penny is worth over five million dollars.",
+  "say": "On day thirty, the penny is worth over five million dollars.",
+  "gap": 0.4
+ },
+ {
+  "show": "That's math, not investing. Real investments don't double every day, and they can lose value.",
+  "say": "That's math, not investing. Real investments don't double every day, and they can lose value.",
+  "gap": 0.4
+ },
+ {
+  "show": "The real lesson: big numbers can fool your gut, so always do the math.",
+  "say": "The real lesson: big numbers can fool your gut, so always do the math.",
+  "gap": 0.4
+ },
+ {
+  "show": "We're building BLOK so anyone can own a fund of their own, from $10.",
+  "say": "We're building Block so anyone can own a fund of their own, from ten dollars.",
+  "gap": 0.4
+ },
+ {
+  "show": "Which would you pick? Tell me below.",
+  "say": "Which would you pick? Tell me below.",
+  "gap": 0
+ }
+]

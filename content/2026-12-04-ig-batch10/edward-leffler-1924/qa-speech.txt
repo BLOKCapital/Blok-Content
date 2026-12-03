@@ -1,0 +1,22 @@
+OK   0   0.25s match=0.93
+   want: In nineteen twenty-four, a Boston securities salesman's idea changed how regular people invest.
+   heard: In 1924, a Boston security salesman's idea changed how regular people invest.
+OK   1   6.24s match=0.93
+   want: His name was Edward Leffler. Back then, owning lots of companies took lots of money.
+   heard: His name was Edward Loeffler. Back then, owning lots of companies took lots of money.
+OK   2  12.07s match=1.00
+   want: His idea: pool money from many people into one fund, so everyone owns a slice of the whole.
+   heard: His idea, pool money from many people into one fund so everyone owns a slice of the whole.
+OK   3  18.16s match=1.00
+   want: And let people put money in or take it out whenever they want.
+   heard: and let people put money in or take it out whenever they want.
+OK   4  21.33s match=1.00
+   want: That became the first modern mutual fund in America.
+   heard: That became the first modern mutual fund in America.
+OK   5  24.50s match=1.00
+   want: We're building Block so anyone can own a fund of their own, from ten dollars.
+   heard: We're building block, so anyone can own a fund of their own from $10.
+OK   6  29.11s match=1.00
+   want: What's one money idea you wish existed? Tell me below.
+   heard: What's one money idea you wish existed? Tell me below.
+lines flagged: 0

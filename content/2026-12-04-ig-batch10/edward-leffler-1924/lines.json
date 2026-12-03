@@ -1,0 +1,37 @@
+[
+ {
+  "show": "In 1924, a Boston securities salesman's idea changed how regular people invest.",
+  "say": "In nineteen twenty-four, a Boston securities salesman's idea changed how regular people invest.",
+  "gap": 0.4
+ },
+ {
+  "show": "His name was Edward Leffler. Back then, owning lots of companies took lots of money.",
+  "say": "His name was Edward Leffler. Back then, owning lots of companies took lots of money.",
+  "gap": 0.4
+ },
+ {
+  "show": "His idea: pool money from many people into one fund, so everyone owns a slice of the whole.",
+  "say": "His idea: pool money from many people into one fund, so everyone owns a slice of the whole.",
+  "gap": 0.4
+ },
+ {
+  "show": "And let people put money in or take it out whenever they want.",
+  "say": "And let people put money in or take it out whenever they want.",
+  "gap": 0.4
+ },
+ {
+  "show": "That became the first modern mutual fund in America.",
+  "say": "That became the first modern mutual fund in America.",
+  "gap": 0.4
+ },
+ {
+  "show": "We're building BLOK so anyone can own a fund of their own, from $10.",
+  "say": "We're building Block so anyone can own a fund of their own, from ten dollars.",
+  "gap": 0.4
+ },
+ {
+  "show": "What's one money idea you wish existed? Tell me below.",
+  "say": "What's one money idea you wish existed? Tell me below.",
+  "gap": 0
+ }
+]
