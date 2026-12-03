@@ -102,6 +102,9 @@ Folder `content/2026-12-04-ig-batch10/`. Scripts, gate receipts and QA: `hooks-a
 
 | When (UTC) | ET / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-04 13:30 | 08:30 / 19:00 | `jays-penny-puzzle/jays-penny-puzzle.mp4` (31 s) | de94fb601b1f730254f7291eee5b41ab | scheduled |
+| 2026-12-04 13:30 | 08:30 / 19:00 | `../2026-12-03-pixel-buy-button/money-machines-1-tap-buy.mp4` (34 s, pixel format, Sheetal-approved, cover 1.0 s) | b0b5b62854d62d1ea75bfcdb1970ba42 | scheduled |
 | 2026-12-04 19:30 | 14:30 / 01:00 | `edward-leffler-1924/edward-leffler-1924.mp4` (35 s) | 389e8e4452d2e3a462e583d0cb87446e | scheduled |
 | 2026-12-05 00:30 | 19:30 / 06:00 | `grandma-ranks-rules/grandma-ranks-rules.mp4` (25 s) | b54c97449f422345e6716ca3ced0b5b9 | scheduled |
+| 2026-12-05 13:30 | 08:30 / 19:00 | `jays-penny-puzzle/jays-penny-puzzle.mp4` (31 s, moved from Dec 4 13:30) | de94fb601b1f730254f7291eee5b41ab | scheduled |
+
+Note for the Dec 4 daily review: Dec 5 13:30 is taken by the penny puzzle, so the Dec 5 batch needs only 2 new reels (19:30 and Dec 6 00:30).
