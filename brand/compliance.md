@@ -28,7 +28,7 @@ This is a marketing guardrail, not legal advice. Escalate anything borderline to
 | "audited" | "security-reviewed by CredShields, SolidityScan and Octane" |
 | "earn yield" | "put your crypto to work" + risk line |
 | "free" | "gasless, with no platform fees today" |
-| "anyone can get rich" | "anyone can start, from 10 USDC" |
+| "anyone can get rich" | "anyone can start, with no minimum" |
 | "Gardeners manage your money" | "Gardeners (coming soon) can trade inside your Garden but can never withdraw" |
 
 ## Status flags (update when things change)

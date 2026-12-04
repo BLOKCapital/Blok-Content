@@ -15,7 +15,7 @@ and rolls their eyes at both Wall Street gatekeeping and crypto casino culture.
 ## Messaging pillars
 1. **Your keys, always.** Self-custody. Nobody, not us and not a Gardener, can move your money out.
 2. **Receipts beat reports.** Every position and trade is on-chain and verifiable. No quarterly PDFs.
-3. **Everyone deserves a Garden.** No minimums (10 USDC), no accreditation, no geography gate, gasless.
+3. **Everyone deserves a Garden.** No minimum at all, no accreditation, no geography gate, gasless.
 4. **Compound, not pump.** Long-term, diversified, rebalanced. Boring is a feature.
 5. **Built by the community.** DAO-governed; BLOKC holders vote on upgrades.
 

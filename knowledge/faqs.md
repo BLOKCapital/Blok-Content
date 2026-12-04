@@ -4,7 +4,7 @@
 
 **Who holds my money?** You do. Assets stay in your smart wallet. Smart contracts enforce the rules; no one, not BLOK and not a Gardener, can withdraw your funds.
 
-**Is there a minimum?** No. You can start with as little as 10 USDC.
+**Is there a minimum?** No. There is no minimum deposit, so you can start with any amount.
 
 **Fees?** None today. Transactions are gasless. Future fee parameters would be set by DAO vote.
 

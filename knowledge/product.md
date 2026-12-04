@@ -19,7 +19,7 @@ Sources: blokcapital.io, docs.blokcapital.io (snapshot in `snapshots/`). Last ve
 ## The solution
 | Problem | BLOK answer |
 |---|---|
-| Gatekeeping | From 10 USDC, no accreditation, no geo restrictions, no KYC at protocol layer |
+| Gatekeeping | No minimum deposit, no accreditation, no geo restrictions, no KYC at protocol layer |
 | Opacity | Every position and transaction on-chain: receipts, not reports |
 | Fees | Gasless; no platform fees today; future fees set by DAO vote |
 | Custody risk | Non-custodial smart wallet; nobody can withdraw but you |
@@ -30,7 +30,7 @@ Sources: blokcapital.io, docs.blokcapital.io (snapshot in `snapshots/`). Last ve
 1. **Sign in with Google**, which creates an ERC-4337 smart wallet (Web3Auth MPC + ZeroDev/Pimlico). No seed phrase.
 2. **Referral → soulbound pass** (Builder / Baddie / Angel, etc.). Each pass unlocks one Garden in a collection.
 3. **Create a Garden**, a personal Diamond (EIP-2535) contract deployed by the GardenFactory. Up to 10 per user.
-4. **Fund it** (Transak on-ramp available; from 10 USDC).
+4. **Fund it** (Transak on-ramp available; any amount, no minimum).
 5. **Choose mode:**
    - **Index Garden:** connects to an Index (e.g. market-cap weighted). The Rebalancer Network
      rebalances all connected Gardens in batched transactions. Two-step intent → execute on a later
