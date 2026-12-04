@@ -6,6 +6,8 @@ fix this file in the same session.
 
 ---
 
+> **Posting times (Dec 4 2026, from audience insights):** followers are ~90% in Spain and most online 13:00-22:00 UTC, peak 19:00-22:00 UTC. Post at **12:30, 16:30, 20:30 UTC** (20:30 first). Don't use ET or IST slots. Re-check `online_followers` and `follower_demographics` monthly.
+
 ## 0. Accounts & IDs (verified 2026-10-09)
 
 | Thing | Value |

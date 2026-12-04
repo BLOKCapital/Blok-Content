@@ -286,3 +286,11 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 |---|---|---|---|---|---|
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
+
+## Dec 4 13:06 UTC: audience and posting times (Sheetal: post when our followers are active)
+Pulled from Instagram account insights (INSTAGRAM_GET_USER_INSIGHTS):
+- **Followers by country (this month):** Spain 395, India 16, Nigeria 10, UK 5, UAE 3, US 2, others 1-2 each. About 90% of followers are in Spain (Madrid 39, Barcelona 30, Seville 16, Zaragoza 11...). Only ~4% are in India, so IST is not the main time zone.
+- **Reached accounts (this month, mostly non-followers via Reels):** US 1,445, India 550, UK 476, Canada 413, Australia 393, Germany 161. Reels reach English-speaking non-followers; the follower base is Spanish.
+- **When followers are online** (online_followers, Nov 28 - Dec 1; Meta reports hours in Pacific time, converted here): 120-180 of them online from about 13:00 to 22:00 UTC (14:00-23:00 Spain), peak 19:00-22:00 UTC (20:00-23:00 Spain). Lowest 01:00-04:00 UTC (25-40 online). Our old 00:30 UTC slot sat in the dip.
+- **New slots:** 12:30, 16:30 and 20:30 UTC (13:30 / 17:30 / 21:30 Spain; 18:00 / 22:00 / 02:00 IST). 20:30 UTC is the best slot; use it first when posting fewer than 3.
+- Open question for Sheetal: a mostly-Spanish follower base for an English US-dollar channel suggests many followers may not be the target audience (possibly from earlier follow campaigns). Worth knowing before judging follower growth.
