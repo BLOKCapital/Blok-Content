@@ -1,0 +1,52 @@
+[
+ {
+  "show": "Pip owns ten shares of a big company. But the name on the company's books isn't his.",
+  "say": "Pip owns ten shares of a big company. But the name on the company's books isn't his.",
+  "gap": 0.25
+ },
+ {
+  "show": "It's Cede & Co.",
+  "say": "It's Seed and Company.",
+  "gap": 0.2
+ },
+ {
+  "show": "Most shares of America's public companies are registered under that one name.",
+  "say": "Most shares of America's public companies are registered under that one name.",
+  "gap": 0.25
+ },
+ {
+  "show": "Why? In 1968, paperwork piled up so badly the stock market shut on Wednesdays, for months.",
+  "say": "Why? In nineteen sixty-eight, paperwork piled up so badly the stock market shut on Wednesdays, for months.",
+  "gap": 0.25
+ },
+ {
+  "show": "So Wall Street parked the certificates in one central vault, and started moving entries on a list instead.",
+  "say": "So Wall Street parked the certificates in one central vault, and started moving entries on a list instead.",
+  "gap": 0.25
+ },
+ {
+  "show": "The vault's list puts the shares in Pip's broker's account. The broker's list says they're Pip's.",
+  "say": "The vault's list puts the shares in Pip's broker's account. The broker's list says they're Pip's.",
+  "gap": 0.25
+ },
+ {
+  "show": "It works, and it's well regulated. But Pip only ever sees the last list.",
+  "say": "It works, and it's well regulated. But Pip only ever sees the last list.",
+  "gap": 0.3
+ },
+ {
+  "show": "Pip wants a fund where the record points straight to him, and he can check it any time.",
+  "say": "Pip wants a fund where the record points straight to him, and he can check it any time.",
+  "gap": 0.25
+ },
+ {
+  "show": "That's what we're building at BLOK. No minimum.",
+  "say": "That's what we're building at Blok. No minimum.",
+  "gap": 0.3
+ },
+ {
+  "show": "Follow. Pip has more questions.",
+  "say": "Follow. Pip has more questions.",
+  "gap": 0.3
+ }
+]

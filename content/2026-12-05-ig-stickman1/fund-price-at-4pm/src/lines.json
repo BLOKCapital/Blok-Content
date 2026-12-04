@@ -1,0 +1,52 @@
+[
+ {
+  "show": "Pip bought a fund at 10 AM. He won't know his price until after 4.",
+  "say": "Pip bought a fund at ten A M. He won't know his price until after four.",
+  "gap": 0.25
+ },
+ {
+  "show": "Mutual funds don't trade all day like stocks.",
+  "say": "Mutual funds don't trade all day like stocks.",
+  "gap": 0.2
+ },
+ {
+  "show": "Every order waits for one price, set after the market closes.",
+  "say": "Every order waits for one price, set after the market closes.",
+  "gap": 0.25
+ },
+ {
+  "show": "Buy at 10, or at 3:30. Same price.",
+  "say": "Buy at ten, or at three thirty. Same price.",
+  "gap": 0.25
+ },
+ {
+  "show": "Order at 4:01? You get the next day's price.",
+  "say": "Order at four oh one? You get the next day's price.",
+  "gap": 0.3
+ },
+ {
+  "show": "The rule dates back to 1968. Before it, some buyers got yesterday's price after seeing today's news.",
+  "say": "The rule dates back to nineteen sixty-eight. Before it, some buyers got yesterday's price after seeing today's news.",
+  "gap": 0.3
+ },
+ {
+  "show": "So now everyone waits. Even Pip.",
+  "say": "So now everyone waits. Even Pip.",
+  "gap": 0.3
+ },
+ {
+  "show": "Pip wants a fund he can check any time: the value, and every holding inside.",
+  "say": "Pip wants a fund he can check any time: the value, and every holding inside.",
+  "gap": 0.25
+ },
+ {
+  "show": "That's what we're building at BLOK. No minimum.",
+  "say": "That's what we're building at Blok. No minimum.",
+  "gap": 0.3
+ },
+ {
+  "show": "Follow. Pip has more questions.",
+  "say": "Follow. Pip has more questions.",
+  "gap": 0.3
+ }
+]

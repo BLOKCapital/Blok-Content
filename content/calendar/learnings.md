@@ -257,3 +257,30 @@ Pending format tests outside the cartoon template: Money Machines #1 pixel reel 
 ## Dec 3 23:10 UTC: direction change from Sheetal
 
 The flat-cartoon template isn't working (Dec 1-3 reels settle at 13-110 views, 4-7 s avg watch, 45-69% skip; followers flat at 440). Sheetal set new standing rules: stickman 3D story style is the default; topics come from what's working on Instagram and competitors' best reels, adapted craftfully; BLOK has no minimum, so no "$10" lines. Cancelled: Grandma eggs, Leffler, Grandma ranks, penny puzzle. Pixel Money Machines on hold. Old-template baseline to beat: best recent 110 views / 6.0 s / 44.7% skip (Alan Naiman).
+
+## Dec 4 02:13 UTC daily review (first stickman batch planned)
+
+| Reel | Age | Views | Avg watch | Skip |
+|---|---|---|---|---|
+| Jay's mom asks (26 s) | ~13 h | 32 | 3.7 s | 63% |
+| Dale Schroeder (39 s) | ~7 h | 24 | 7.3 s | 50% |
+| Pizza POV | ~25 h | 18 | 7.1 s | 68.8% |
+| Grandma's envelope | ~31 h | 15 | 5.4 s | 64% |
+| Alan Naiman | ~37 h | 110 | 6.0 s | 44.7% |
+| Best ever (Jay's grandpa, First in family) | 3+ days | 127-134 | 9.7 s | 36-39% |
+
+Followers 440 (flat 7 days). Verdict: the short-format test failed (Jay's mom 63% skip) and the cartoon template is worn out, which matches Sheetal's call.
+
+Research: planned to pull peer accounts' top reels (ScrapeCreators via Composio, IG business discovery). Blocked: Composio wallet out of credits, and the IG Login API has no business_discovery. Used 2026 finance-reel format roundups instead. Adapted formats (structure only): "what actually happens when..." mechanism explainers, "everyone laughed at him" underdog origin, and number-led hooks.
+
+Plan for Dec 5 (stickman batch 1, recurring character Pip so the series gives a follow reason):
+1. Who owns your shares (Cede & Co.), mechanism. 00:30 UTC.
+2. The 10 AM fund order (forward pricing), mechanism. 13:30 UTC.
+3. Bogle's Folly, underdog origin with a real person. 19:30 UTC.
+No comment-FUND CTA, no "$10", "no minimum" in the BLOK line, ends on "Follow. Pip has more questions."
+
+Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 24 h. Track each stickman reel in its own section below.
+
+### Stickman tracking
+| Reel | Posted (UTC) | 24 h views | Avg watch | Skip | Follows |
+|---|---|---|---|---|---|

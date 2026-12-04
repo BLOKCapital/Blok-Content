@@ -108,3 +108,12 @@ Folder `content/2026-12-04-ig-batch10/`. Scripts, gate receipts and QA: `hooks-a
 | 2026-12-05 13:30 | 08:30 / 19:00 | `jays-penny-puzzle/jays-penny-puzzle.mp4` (31 s, moved from Dec 4 13:30) | de94fb601b1f730254f7291eee5b41ab | cancelled (Sheetal Dec 3: old style retired) |
 
 Dec 3 23:10 UTC: Sheetal retired the old styles. All queued old-style reels cancelled; from now on only stickman 3D story reels (see docs/playbook.md 4b). Dec 4 slots are open; the vault reel takes Dec 4 19:30 UTC if she approves it.
+
+## 2026-12-05 · Instagram Reels stickman batch 1 (same standing approval, Sheetal's Dec 3 rules)
+Folder `content/2026-12-05-ig-stickman1/`. Scripts, gate receipts and QA: `hooks-and-scripts.md`. Cover 1.0 s.
+
+| When (UTC) | ET / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-12-05 00:30 | 19:30 / 06:00 | `who-owns-your-shares/who-owns-your-shares.mp4` (46 s) | 475873a5a7f15ab578184be9f194b000 | scheduled |
+| 2026-12-05 13:30 | 08:30 / 19:00 | `fund-price-at-4pm/fund-price-at-4pm.mp4` (38 s) | 2d64c5eb068cdd2ec89c931c30bc9834 | scheduled |
+| 2026-12-05 19:30 | 14:30 / 01:00 | `bogles-folly/bogles-folly.mp4` (52 s) | 91c7ba9f62a33899dd92e9888f8facb8 | scheduled |

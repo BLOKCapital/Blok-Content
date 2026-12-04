@@ -1,0 +1,52 @@
+[
+ {
+  "show": "One man's idea got mocked so hard, a Wall Street firm printed a poster: \"Index funds are un-American!\"",
+  "say": "One man's idea got mocked so hard, a Wall Street firm printed a poster: Index funds are un-American!",
+  "gap": 0.3
+ },
+ {
+  "show": "His name was John Bogle. His idea: skip the picking and buy every stock in the index.",
+  "say": "His name was John Bogle. His idea: skip the picking and buy every stock in the index.",
+  "gap": 0.25
+ },
+ {
+  "show": "No star stock picker. No guessing. Just the whole index.",
+  "say": "No star stock picker. No guessing. Just the whole index.",
+  "gap": 0.25
+ },
+ {
+  "show": "In 1976, he hoped to raise up to $150 million.",
+  "say": "In nineteen seventy-six, he hoped to raise up to a hundred and fifty million dollars.",
+  "gap": 0.2
+ },
+ {
+  "show": "He raised just $11.3 million. Critics called it Bogle's Folly.",
+  "say": "He raised just eleven point three million dollars. Critics called it Bogle's Folly.",
+  "gap": 0.3
+ },
+ {
+  "show": "Since 2024, index funds in America hold more money than funds run by professional pickers.",
+  "say": "Since twenty twenty-four, index funds in America hold more money than funds run by professional pickers.",
+  "gap": 0.25
+ },
+ {
+  "show": "The folly became how millions of regular people invest.",
+  "say": "The folly became how millions of regular people invest.",
+  "gap": 0.3
+ },
+ {
+  "show": "Pip's takeaway: judge an idea by how it works, not by who laughs.",
+  "say": "Pip's takeaway: judge an idea by how it works, not by who laughs.",
+  "gap": 0.3
+ },
+ {
+  "show": "Here's how ours works: a fund of your own, no minimum, every holding visible any time. That's BLOK.",
+  "say": "Here's how ours works: a fund of your own, no minimum, every holding visible any time. That's Blok.",
+  "gap": 0.3
+ },
+ {
+  "show": "Follow. Pip has more questions.",
+  "say": "Follow. Pip has more questions.",
+  "gap": 0.3
+ }
+]
