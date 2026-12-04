@@ -284,3 +284,5 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 ### Stickman tracking
 | Reel | Posted (UTC) | 24 h views | Avg watch | Skip | Follows |
 |---|---|---|---|---|---|
+
+Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".

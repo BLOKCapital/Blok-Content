@@ -15,6 +15,8 @@ Here's how ours works: a fund of your own, no minimum, every holding visible any
 
 Sources: Vanguard "50 Years, 50 Facts"; Morningstar, "Index Funds Have Officially Won" (Jan 2024, US mutual funds and ETFs); the poster was made by the Leuthold Group (Financial Advisor magazine). Past results don't predict future ones.
 
+What money idea do people laugh at today that you think will win? Comment below 👇
+
 Educational content only, not financial or investment advice. Investing carries risk and you can lose money. Only invest what you can afford to lose.
 
 AI-generated voiceover. Animation made in code. Original music.

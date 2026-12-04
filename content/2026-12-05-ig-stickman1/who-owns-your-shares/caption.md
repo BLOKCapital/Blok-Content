@@ -13,6 +13,8 @@ We're building BLOK so your fund can point straight to you, and you can check it
 
 How it works in plain terms: shares held "in street name" are registered to Cede & Co., the nominee of the Depository Trust Company (DTC). You're the beneficial owner, and your broker's records show your shares. Sources: SEC Investor.gov ("Holding your securities"), DTCC, NYSE 1968 Wednesday closures.
 
+Did you know whose name is on your shares? Comment YES or NO 👇
+
 Educational content only, not financial or investment advice. Investing carries risk and you can lose money. Only invest what you can afford to lose.
 
 AI-generated voiceover. Animation made in code. Original music.

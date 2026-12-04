@@ -13,6 +13,8 @@ We're building BLOK so you can check your fund any time: the value, and every ho
 
 Rule: SEC Rule 22c-1 (forward pricing), adopted 1968. Cutoff times vary by broker and fund; many use 4 PM Eastern. Prices in the video are illustrative. Sources: 17 CFR 270.22c-1, SEC.
 
+Would you rather see your fund's price live, or is once a day fine? Tell me in the comments 👇
+
 Educational content only, not financial or investment advice. Investing carries risk and you can lose money. Only invest what you can afford to lose.
 
 AI-generated voiceover. Animation made in code. Original music.
