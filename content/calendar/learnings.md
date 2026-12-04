@@ -284,7 +284,8 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 ### Stickman tracking
 | Reel | Posted (UTC) | 24 h views | Avg watch | Skip | Follows |
 |---|---|---|---|---|---|
-| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | | | | |
+| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,235 at 7.5 h (reach 1,075) | 20.4 s | 25.7% | 6 likes, 2 saves, 0 comments |
+| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -295,3 +296,7 @@ Pulled from Instagram account insights (INSTAGRAM_GET_USER_INSIGHTS):
 - **When followers are online** (online_followers, Nov 28 - Dec 1; Meta reports hours in Pacific time, converted here): 120-180 of them online from about 13:00 to 22:00 UTC (14:00-23:00 Spain), peak 19:00-22:00 UTC (20:00-23:00 Spain). Lowest 01:00-04:00 UTC (25-40 online). Our old 00:30 UTC slot sat in the dip.
 - **New slots:** 12:30, 16:30 and 20:30 UTC (13:30 / 17:30 / 21:30 Spain; 18:00 / 22:00 / 02:00 IST). 20:30 UTC is the best slot; use it first when posting fewer than 3.
 - Open question for Sheetal: a mostly-Spanish follower base for an English US-dollar channel suggests many followers may not be the target audience (possibly from earlier follow campaigns). Worth knowing before judging follower growth.
+
+
+## Dec 4 20:35 UTC: first stickman reel result
+The vault reel (posted 13:07 UTC) has 1,235 views and 1,075 reach after 7.5 h, 20.4 s average watch and 25.7% skip. That's about 9x the best old-template reel (134 views) and twice the watch time, with the lowest skip rate we've had. The stickman style works. Still 0 comments, even with the comment-FUND line, so the comment question at the end of captions is the next thing to test.
