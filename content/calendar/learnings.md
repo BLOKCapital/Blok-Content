@@ -284,8 +284,9 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 ### Stickman tracking
 | Reel | Posted (UTC) | 24 h views | Avg watch | Skip | Follows |
 |---|---|---|---|---|---|
-| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,521 at 13 h (reach 1,335) | 19.7 s | 26.6% | 10 likes, 2 saves, 0 comments |
-| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 179 at 5.7 h (reach 153) | 15.1 s | 34.4% | 3 likes, 0 comments |
+| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,531 at 27 h (reach 1,341) | 19.6 s | 26.8% | 10 likes, 2 saves, 0 comments |
+| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 430 at 20 h (reach 385) | 15.9 s | 34.0% | 5 likes, 1 save, 0 comments |
+| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
