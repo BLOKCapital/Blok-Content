@@ -116,7 +116,7 @@ Folder `content/2026-12-05-ig-stickman1/`. Scripts, gate receipts and QA: `hooks
 |---|---|---|---|---|
 | 2026-12-04 20:30 | 21:30 Spain / 02:00 IST | `who-owns-your-shares/who-owns-your-shares.mp4` (46 s) | 475873a5a7f15ab578184be9f194b000 | posted [DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/) |
 | 2026-12-05 16:30 | 17:30 Spain / 22:00 IST | `fund-price-at-4pm/fund-price-at-4pm.mp4` (38 s) | 2d64c5eb068cdd2ec89c931c30bc9834 | posted [Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/) |
-| 2026-12-05 20:30 | 21:30 Spain / 02:00 IST | `bogles-folly/bogles-folly.mp4` (52 s) | 91c7ba9f62a33899dd92e9888f8facb8 | scheduled |
+| 2026-12-05 20:30 | 21:30 Spain / 02:00 IST | `bogles-folly/bogles-folly.mp4` (52 s) | 91c7ba9f62a33899dd92e9888f8facb8 | posted [DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/) |
 
 Dec 4 13:06 UTC: Sheetal asked to drop ET slots and post when followers are active. Audience data says followers are ~90% in Spain, so the batch moved to 20:30 / 16:30 / 20:30 UTC (see learnings Dec 4 audience section). The vault reel posted ~13:05 UTC Dec 4 (stickman thread).
 
