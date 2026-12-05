@@ -119,3 +119,12 @@ Folder `content/2026-12-05-ig-stickman1/`. Scripts, gate receipts and QA: `hooks
 | 2026-12-05 20:30 | 21:30 Spain / 02:00 IST | `bogles-folly/bogles-folly.mp4` (52 s) | 91c7ba9f62a33899dd92e9888f8facb8 | scheduled |
 
 Dec 4 13:06 UTC: Sheetal asked to drop ET slots and post when followers are active. Audience data says followers are ~90% in Spain, so the batch moved to 20:30 / 16:30 / 20:30 UTC (see learnings Dec 4 audience section). The vault reel posted ~13:05 UTC Dec 4 (stickman thread).
+
+## 2026-12-06 · Instagram Reels stickman batch 2 (standing approval; follower-peak slots)
+Folder `content/2026-12-06-ig-stickman2/`. Scripts, gate receipts and QA: `hooks-and-scripts.md`. Cover 1.0 s.
+
+| When (UTC) | Spain / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-12-06 12:30 | 13:30 / 18:00 | `print-a-hundred/print-a-hundred.mp4` (44 s) | 25f8d7712f7f3114199616c3cc90d754 | scheduled |
+| 2026-12-06 16:30 | 17:30 / 22:00 | `two-dollar-bill/two-dollar-bill.mp4` (53 s) | eec5ff17f607c902ed79137d59e2c5cc | scheduled |
+| 2026-12-06 20:30 | 21:30 / 02:00 | `penny-or-million/penny-or-million.mp4` (45 s) | ad8a758cbbd4645ce5ef91bdbc12407e | scheduled |

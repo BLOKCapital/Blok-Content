@@ -1,0 +1,52 @@
+[
+ {
+  "show": "Pip got a choice: one million dollars today, or one penny that doubles every day for thirty days.",
+  "say": "Pip got a choice: one million dollars today, or one penny that doubles every day for thirty days.",
+  "gap": 0.25
+ },
+ {
+  "show": "He took the million. A lot of people would.",
+  "say": "He took the million. A lot of people would.",
+  "gap": 0.25
+ },
+ {
+  "show": "Day ten, the penny is worth five dollars and twelve cents.",
+  "say": "Day ten, the penny is worth five dollars and twelve cents.",
+  "gap": 0.25
+ },
+ {
+  "show": "Day twenty: about five thousand dollars.",
+  "say": "Day twenty: about five thousand dollars.",
+  "gap": 0.25
+ },
+ {
+  "show": "Still nothing next to a million. Pip feels smart.",
+  "say": "Still nothing next to a million. Pip feels smart.",
+  "gap": 0.25
+ },
+ {
+  "show": "Day twenty-eight: about one point three million.",
+  "say": "Day twenty-eight: about one point three million.",
+  "gap": 0.25
+ },
+ {
+  "show": "Day thirty: about five point four million dollars.",
+  "say": "Day thirty: about five point four million dollars.",
+  "gap": 0.25
+ },
+ {
+  "show": "Half of it showed up on the very last day. Doubling is slow, slow, then all at once.",
+  "say": "Half of it showed up on the very last day. Doubling is slow, slow, then all at once.",
+  "gap": 0.25
+ },
+ {
+  "show": "Real investments don't double every day, and they can lose money. But that's how compounding works. BLOK has no minimum, so anyone can start and learn.",
+  "say": "Real investments don't double every day, and they can lose money. But that's how compounding works. Blok has no minimum, so anyone can start and learn.",
+  "gap": 0.25
+ },
+ {
+  "show": "Which one would you pick? Comment A or B. Pip has more questions, so follow.",
+  "say": "Which one would you pick? Comment A or B. Pip has more questions, so follow.",
+  "gap": 0.25
+ }
+]

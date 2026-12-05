@@ -1,0 +1,52 @@
+[
+ {
+  "show": "Pip asks what it costs to print a hundred-dollar bill. Guess before he finds out.",
+  "say": "Pip asks what it costs to print a hundred-dollar bill. Guess before he finds out.",
+  "gap": 0.25
+ },
+ {
+  "show": "Not a dollar. Not even a quarter.",
+  "say": "Not a dollar. Not even a quarter.",
+  "gap": 0.25
+ },
+ {
+  "show": "About eleven cents.",
+  "say": "About eleven cents.",
+  "gap": 0.25
+ },
+ {
+  "show": "A one-dollar bill costs about four cents.",
+  "say": "A one-dollar bill costs about four cents.",
+  "gap": 0.25
+ },
+ {
+  "show": "The hundred costs more for its security tricks: a 3D ribbon, color-shifting ink, a hidden portrait you see in the light.",
+  "say": "The hundred costs more for its security tricks: a three D ribbon, color-shifting ink, a hidden portrait you see in the light.",
+  "gap": 0.25
+ },
+ {
+  "show": "So the paper isn't what makes it worth a hundred. Trust is.",
+  "say": "So the paper isn't what makes it worth a hundred. Trust is.",
+  "gap": 0.25
+ },
+ {
+  "show": "And most of America's money isn't paper at all. About nine in ten dollars are just balances in bank records.",
+  "say": "And most of America's money isn't paper at all. About nine in ten dollars are just balances in bank records.",
+  "gap": 0.25
+ },
+ {
+  "show": "Pip's fund shows up as a number too, on a statement that only updates now and then.",
+  "say": "Pip's fund shows up as a number too, on a statement that only updates now and then.",
+  "gap": 0.25
+ },
+ {
+  "show": "We think you should be able to see the record behind the number, any time. That's BLOK. No minimum.",
+  "say": "We think you should be able to see the record behind the number, any time. That's Blok. No minimum.",
+  "gap": 0.25
+ },
+ {
+  "show": "What was your guess? Comment it below. Follow, Pip has more questions.",
+  "say": "What was your guess? Comment it below. Follow, Pip has more questions.",
+  "gap": 0.25
+ }
+]
