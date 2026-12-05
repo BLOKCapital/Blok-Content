@@ -314,3 +314,4 @@ Changes for Dec 6 (stickman batch 2):
 2. Spectacle/curiosity facts with a person in the first line (vault-style), fewer pure mechanisms.
 3. Slots: 12:30 / 16:30 / 20:30 UTC (13:30 / 17:30 / 21:30 Spain).
 Note (gate, Dec 5): "a fund of your own" is risky wording because "fund" is a regulated term and BLOK isn't a fund. From batch 2 on, say "a portfolio of your own". (Pip #3, already rendered, still says "fund".)
+Pipeline notes (Dec 5): each lines.json entry needs show, say and gap (0.25) or assemble.py fails; newest film.js examples are /home/user/sm/r4-r6 (board text driven by line-fraction helper F(LS,l,f) so it survives timing changes).
