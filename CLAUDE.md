@@ -22,7 +22,7 @@ Read this file first in every session. For depth, go to `knowledge/` and `brand/
 > `engine/`); the old flat-cartoon template, papercraft and pixel styles are retired. (2) Pick topics from what is
 > working on Instagram right now and from competitors' best reels; adapt their scripts and trends craftfully
 > (keep structure and angle, rewrite every line, never copy word for word, never name them). (3) BLOK has no
-> minimum: never say "from $10"; say "no minimum" / anyone can start.
+> minimum: never say "from $10"; say "no minimum" / anyone can start. (4) Sheetal, Dec 6: post **2** reels a day (not 3), timed around when Kallaway (@kallawaymarketing) posts; slots in `content/calendar/scheduled.md`.
 
 ---
 
