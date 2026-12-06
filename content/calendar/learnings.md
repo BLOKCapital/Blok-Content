@@ -286,9 +286,10 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 |---|---|---|---|---|---|
 | The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,534 at 47 h (reach 1,343) | 19.6 s | 27.0% | 10 likes, 2 saves, 0 comments |
 | Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 470 at 40 h (reach 425) | 16.0 s | 34.6% | 5 likes, 1 save, 0 comments |
-| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 164 at 20 h (reach 148) | 8.7 s | 46.0% | 5 likes, 0 comments |
-| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 195 at 16 h (reach 177) | 12.4 s | 38.8% | 3 likes, 0 comments |
-| Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | | | | first comment-question reel |
+| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 166 at 24 h (reach 150) | 8.8 s | 46.1% | 5 likes, 0 comments |
+| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 201 at 20 h (reach 184) | 12.1 s | 39.7% | 3 likes, 0 comments |
+| Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | 165 at 4 h (reach 138) | 12.0 s | 41.0% | 0 likes, 0 comments (first comment-question reel) |
+| Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
