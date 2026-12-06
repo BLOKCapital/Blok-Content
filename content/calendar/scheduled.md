@@ -125,7 +125,7 @@ Folder `content/2026-12-06-ig-stickman2/`. Scripts, gate receipts and QA: `hooks
 
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-06 12:30 | 13:30 / 18:00 | `print-a-hundred/print-a-hundred.mp4` (44 s) | 25f8d7712f7f3114199616c3cc90d754 | scheduled |
+| 2026-12-06 12:30 | 13:30 / 18:00 | `print-a-hundred/print-a-hundred.mp4` (44 s) | 25f8d7712f7f3114199616c3cc90d754 | posted 12:31 UTC, [Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/) |
 | 2026-12-06 16:30 | 17:30 / 22:00 | `two-dollar-bill/two-dollar-bill.mp4` (53 s) | eec5ff17f607c902ed79137d59e2c5cc | scheduled |
 | 2026-12-06 20:30 | 21:30 / 02:00 | `penny-or-million/penny-or-million.mp4` (45 s) | ad8a758cbbd4645ce5ef91bdbc12407e | scheduled |
 

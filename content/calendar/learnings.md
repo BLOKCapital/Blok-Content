@@ -284,10 +284,11 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 ### Stickman tracking
 | Reel | Posted (UTC) | 24 h views | Avg watch | Skip | Follows |
 |---|---|---|---|---|---|
-| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,531 at 27 h (reach 1,341) | 19.6 s | 26.8% | 10 likes, 2 saves, 0 comments |
-| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 430 at 20 h (reach 385) | 15.9 s | 34.0% | 5 likes, 1 save, 0 comments |
-| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 143 at 10 h (reach 128) | 8.7 s | 47.3% | 5 likes, 0 comments |
-| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 157 at 6 h (reach 144) | 12.0 s | 41.3% | 0 likes, 0 comments |
+| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,534 at 47 h (reach 1,343) | 19.6 s | 27.0% | 10 likes, 2 saves, 0 comments |
+| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 470 at 40 h (reach 425) | 16.0 s | 34.6% | 5 likes, 1 save, 0 comments |
+| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 164 at 20 h (reach 148) | 8.7 s | 46.0% | 5 likes, 0 comments |
+| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 195 at 16 h (reach 177) | 12.4 s | 38.8% | 3 likes, 0 comments |
+| Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | | | | first comment-question reel |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
