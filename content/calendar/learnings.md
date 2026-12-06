@@ -286,8 +286,8 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 |---|---|---|---|---|---|
 | The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,531 at 27 h (reach 1,341) | 19.6 s | 26.8% | 10 likes, 2 saves, 0 comments |
 | Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 430 at 20 h (reach 385) | 15.9 s | 34.0% | 5 likes, 1 save, 0 comments |
-| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 136 at 4 h (reach 122) | 8.8 s | 45.9% | 5 likes, 0 comments |
-| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | | | | |
+| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 143 at 10 h (reach 128) | 8.7 s | 47.3% | 5 likes, 0 comments |
+| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 157 at 6 h (reach 144) | 12.0 s | 41.3% | 0 likes, 0 comments |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -319,3 +319,7 @@ Note (gate, Dec 5): "a fund of your own" is risky wording because "fund" is a re
 Pipeline notes (Dec 5): each lines.json entry needs show, say and gap (0.25) or assemble.py fails; newest film.js examples are /home/user/sm/r4-r6 (board text driven by line-fraction helper F(LS,l,f) so it survives timing changes).
 
 Dec 5 20:35 UTC: Pip #1 469 views / 16.0 s / 34.4% skip at 24 h. Pip #2 (fund pricing mechanism) is weaker early: 136 views / 8.8 s / 45.9% skip at 4 h. Mechanism topics about fund plumbing hold less well than spectacle or story hooks.
+
+## Dec 6 02:13 UTC daily review
+Ranking by hook type (stickman only): hidden place/spectacle (vault 1,533 views, 26.9% skip) > hidden fact about your own money (Pip #1, 469, 34.4%) > underdog story (Pip #3, 157 at 6 h, 41.3%) > fund-plumbing mechanism (Pip #2, 143 at 10 h, 47.3%). Followers still 440; 0 comments on every reel.
+Changes for Dec 7: only "secret of money" hooks (strange place, famous person's first mistake, a bill nobody could spend); no fund-plumbing mechanisms. Keep the spoken + on-screen comment question (first test of it posts Dec 6, judge on Dec 7).
