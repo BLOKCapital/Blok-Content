@@ -135,7 +135,7 @@ Folder `content/2026-12-07-ig-stickman3/`. Scripts, gate receipts, sources and Q
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
 | 2026-12-08 16:30 | 17:30 / 22:00 | `buffett-first-stock/buffett-first-stock.mp4` (50 s) | 33cd570c4f9472053030461996b45f50 | scheduled (moved from Dec 7 12:30: Sheetal cut to 2 reels a day, Dec 6) |
-| 2026-12-07 16:30 | 17:30 / 22:00 | `hundred-thousand-bill/hundred-thousand-bill.mp4` (46 s) | 39feadda56a45159d52130c765d55bc4 | scheduled |
+| 2026-12-07 16:30 | 17:30 / 22:00 | `hundred-thousand-bill/hundred-thousand-bill.mp4` (46 s) | 39feadda56a45159d52130c765d55bc4 | posted 16:32 UTC, [Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/) |
 | 2026-12-07 20:30 | 21:30 / 02:00 | `stone-money/stone-money.mp4` (48 s) | 6beebd0cc07d51b5ac0f83512228aa8d | scheduled |
 
 Dec 6 16:34 UTC, Sheetal: post 2 reels a day, not 3, timed around when Kallaway (@kallawaymarketing) posts. His times are not pulled yet (Composio wallet out of credits); until then the slots are 16:30 and 20:30 UTC.
