@@ -284,12 +284,12 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 ### Stickman tracking
 | Reel | Posted (UTC) | 24 h views | Avg watch | Skip | Follows |
 |---|---|---|---|---|---|
-| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,534 at 47 h (reach 1,343) | 19.6 s | 27.0% | 10 likes, 2 saves, 0 comments |
-| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 470 at 40 h (reach 425) | 16.0 s | 34.6% | 5 likes, 1 save, 0 comments |
-| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 166 at 24 h (reach 150) | 8.8 s | 46.1% | 5 likes, 0 comments |
-| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 201 at 20 h (reach 184) | 12.1 s | 39.7% | 3 likes, 0 comments |
-| Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | 165 at 4 h (reach 138) | 12.0 s | 41.0% | 0 likes, 0 comments (first comment-question reel) |
-| Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | | | | |
+| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,536 at 61 h (reach 1,345) | 19.6 s | 27.1% | 11 likes, 2 saves, 0 comments |
+| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 472 at 54 h (reach 426) | 15.9 s | 34.7% | 6 likes, 1 save, 0 comments |
+| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 174 at 34 h (reach 153) | 8.6 s | 47.4% | 5 likes, 0 comments |
+| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 216 at 30 h (reach 194) | 13.6 s | 38.9% | 4 likes, 0 comments |
+| Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | 183 at 14 h (reach 154) | 12.0 s | 41.7% | 1 like, 0 comments (first comment-question reel) |
+| Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,243 at 10 h (reach 1,110) | 14.7 s | 32.6% | 14 likes, 0 comments |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -325,3 +325,9 @@ Dec 5 20:35 UTC: Pip #1 469 views / 16.0 s / 34.4% skip at 24 h. Pip #2 (fund pr
 ## Dec 6 02:13 UTC daily review
 Ranking by hook type (stickman only): hidden place/spectacle (vault 1,533 views, 26.9% skip) > hidden fact about your own money (Pip #1, 469, 34.4%) > underdog story (Pip #3, 157 at 6 h, 41.3%) > fund-plumbing mechanism (Pip #2, 143 at 10 h, 47.3%). Followers still 440; 0 comments on every reel.
 Changes for Dec 7: only "secret of money" hooks (strange place, famous person's first mistake, a bill nobody could spend); no fund-plumbing mechanisms. Keep the spoken + on-screen comment question (first test of it posts Dec 6, judge on Dec 7).
+
+## Dec 7 02:13 UTC daily review
+Breakout: Pip #5 "arrested for paying with real $2 bills" hit 1,243 views in 10 h (reach 1,110, 32.6% skip, 14.7 s avg watch, 14 likes), the best reel since the vault and the most likes of any reel. Pip #6 "guess what a $100 costs to print" stalled at 183 / 41.7% skip.
+What it says: a real person + a shocking consequence ("he ended up in handcuffs") in the first line beats a quiz hook. Guess-the-number openers don't stop the scroll. Still 0 comments on every reel, including both reels with a spoken + on-screen question, so the question alone doesn't drive comments.
+Changes for the next batch: (1) lead with a real person and a dramatic consequence in the first 3 seconds (arrested, sued, lost everything, banned); (2) make the end question a pick-a-side opinion ("would you have done the same? yes or no") rather than trivia; (3) Dec 8 runs Buffett (person + mistake) and penny (choice). The Dec 7 $100,000-bill reel opens with a "biggest bill" fact, so expect it to land closer to Pip #6.
+Schedule: 2 reels a day from Dec 7 (Sheetal, Dec 6). Dec 8 is already full (Buffett 16:30, penny 20:30 UTC), so no new reels today. Kallaway posting times still blocked: Composio wallet out of credits.
