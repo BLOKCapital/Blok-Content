@@ -284,15 +284,16 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 ### Stickman tracking
 | Reel | Posted (UTC) | 24 h views | Avg watch | Skip | Follows |
 |---|---|---|---|---|---|
-| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,536 at 61 h (reach 1,345) | 19.6 s | 27.1% | 11 likes, 2 saves, 0 comments |
-| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 472 at 54 h (reach 426) | 15.9 s | 34.7% | 6 likes, 1 save, 0 comments |
-| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 174 at 34 h (reach 153) | 8.6 s | 47.4% | 5 likes, 0 comments |
-| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 216 at 30 h (reach 194) | 13.6 s | 38.9% | 4 likes, 0 comments |
-| Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | 195 at 28 h (reach 163) | 11.5 s | 42.8% | 2 likes, 0 comments (first comment-question reel) |
-| Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,331 at 34 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
-| Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 142 at 24 h (reach 132) | 9.6 s | 38.2% | 2 likes, 0 comments |
-| Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 150 at 20 h (reach 136) | 11.8 s | 39.3% | 1 like, 0 comments |
-| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | | | | |
+| The vault (stickman #0, [DghxlU_hDNJ](https://www.instagram.com/reel/DghxlU_hDNJ/), posted by the stickman thread) | Dec 4 13:07 | 1,539 at 103 h (reach 1,349) | 19.5 s | 27.2% | 11 likes, 2 saves, 0 comments |
+| Pip #1 who owns your shares ([DgikdDUROFE](https://www.instagram.com/reel/DgikdDUROFE/)) | Dec 4 20:32 | 473 at 96 h (reach 427) | 15.9 s | 34.9% | 6 likes, 1 save, 0 comments |
+| Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 176 at 76 h (reach 155) | 8.6 s | 48.1% | 5 likes, 0 comments |
+| Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 216 at 72 h (reach 194) | 13.6 s | 38.9% | 4 likes, 0 comments |
+| Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | 195 at 56 h (reach 163) | 11.5 s | 42.8% | 2 likes, 0 comments (first comment-question reel) |
+| Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,332 at 52 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
+| Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 142 at 28 h (reach 132) | 9.6 s | 38.2% | 2 likes, 0 comments |
+| Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 150 at 24 h (reach 136) | 11.8 s | 39.3% | 1 like, 0 comments |
+| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 128 at 4 h (reach 109) | 11.8 s | 51.8% | 2 likes, 0 comments |
+| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
