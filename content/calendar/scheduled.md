@@ -139,3 +139,11 @@ Folder `content/2026-12-07-ig-stickman3/`. Scripts, gate receipts, sources and Q
 | 2026-12-07 20:30 | 21:30 / 02:00 | `stone-money/stone-money.mp4` (48 s) | 6beebd0cc07d51b5ac0f83512228aa8d | posted 20:32 UTC, [DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/) |
 
 Dec 6 16:34 UTC, Sheetal: post 2 reels a day, not 3, timed around when Kallaway (@kallawaymarketing) posts. His times are not pulled yet (Composio wallet out of credits); until then the slots are 16:30 and 20:30 UTC.
+
+## 2026-12-09 · Instagram Reels stickman batch 4 (standing approval; 2 a day)
+Folder `content/2026-12-09-ig-stickman4/`. Scripts, gate receipts, sources and QA: `hooks-and-scripts.md`. Cover 1.0 s. Both open on a real person + consequence and end on a pick-a-side question.
+
+| When (UTC) | Spain / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-12-09 16:30 | 17:30 / 22:00 | `apple-ten-percent/apple-ten-percent.mp4` (53 s) | c2e99e61380e4f9653b91e477ce1f8cd | scheduled |
+| 2026-12-09 20:30 | 21:30 / 02:00 | `bank-mistake/bank-mistake.mp4` (52 s) | 21ed8f7814d4a111bf30be9f7e02707d | scheduled |
