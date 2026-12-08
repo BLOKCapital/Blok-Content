@@ -289,9 +289,9 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #2 the 10 AM fund order ([Dgktrn1yOad](https://www.instagram.com/reel/Dgktrn1yOad/)) | Dec 5 16:31 | 174 at 34 h (reach 153) | 8.6 s | 47.4% | 5 likes, 0 comments |
 | Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 216 at 30 h (reach 194) | 13.6 s | 38.9% | 4 likes, 0 comments |
 | Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | 195 at 28 h (reach 163) | 11.5 s | 42.8% | 2 likes, 0 comments (first comment-question reel) |
-| Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,329 at 24 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
-| Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 125 at 4 h (reach 118) | 8.7 s | 39.7% | 1 like, 0 comments |
-| Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | | | | |
+| Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,331 at 34 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
+| Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 127 at 10 h (reach 119) | 8.6 s | 39.0% | 2 likes, 0 comments |
+| Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 148 at 6 h (reach 133) | 12.0 s | 37.6% | 1 like, 0 comments |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -333,3 +333,8 @@ Breakout: Pip #5 "arrested for paying with real $2 bills" hit 1,243 views in 10 
 What it says: a real person + a shocking consequence ("he ended up in handcuffs") in the first line beats a quiz hook. Guess-the-number openers don't stop the scroll. Still 0 comments on every reel, including both reels with a spoken + on-screen question, so the question alone doesn't drive comments.
 Changes for the next batch: (1) lead with a real person and a dramatic consequence in the first 3 seconds (arrested, sued, lost everything, banned); (2) make the end question a pick-a-side opinion ("would you have done the same? yes or no") rather than trivia; (3) Dec 8 runs Buffett (person + mistake) and penny (choice). The Dec 7 $100,000-bill reel opens with a "biggest bill" fact, so expect it to land closer to Pip #6.
 Schedule: 2 reels a day from Dec 7 (Sheetal, Dec 6). Dec 8 is already full (Buffett 16:30, penny 20:30 UTC), so no new reels today. Kallaway posting times still blocked: Composio wallet out of credits.
+
+## Dec 8 02:13 UTC daily review
+Dec 7 pair underperformed: $100,000 bill 127 views at 10 h (8.6 s avg, 39% skip), Yap stone 148 at 6 h (12.0 s, 37.6%). Both open on a fact/story, not on a person in trouble. The $2-bill arrest (1,331 views, 14 likes) is still the only stickman breakout besides the vault. Comments: 0 on all reels.
+Changes for Dec 9: both reels open on a real person + a dramatic consequence (a couple charged after spending a bank's $120,000 mistake; the Apple co-founder who sold 10% for $800), and both end on a pick-a-side question ("Would you have told the bank?", "Would you have sold?").
+Kallaway times still blocked (Composio wallet empty); slots stay 16:30 / 20:30 UTC.
