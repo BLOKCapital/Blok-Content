@@ -147,3 +147,11 @@ Folder `content/2026-12-09-ig-stickman4/`. Scripts, gate receipts, sources and Q
 |---|---|---|---|---|
 | 2026-12-09 16:30 | 17:30 / 22:00 | `apple-ten-percent/apple-ten-percent.mp4` (53 s) | c2e99e61380e4f9653b91e477ce1f8cd | scheduled |
 | 2026-12-09 20:30 | 21:30 / 02:00 | `bank-mistake/bank-mistake.mp4` (52 s) | 21ed8f7814d4a111bf30be9f7e02707d | scheduled |
+
+## 2026-12-10 · Instagram Reels stickman batch 5 (standing approval; 2 a day)
+Folder `content/2026-12-10-ig-stickman5/`. Scripts, gate receipts, sources and QA: `hooks-and-scripts.md`. Cover 1.0 s. Line 0 carries a big money outcome tied to a person; both end on a yes/no about the viewer.
+
+| When (UTC) | Spain / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-12-10 16:30 | 17:30 / 22:00 | `newton-south-sea/newton-south-sea.mp4` (51 s) | 0796bcce7f470d4d6f6b99b2f68a1696 | scheduled |
+| 2026-12-10 20:30 | 21:30 / 02:00 | `janitor-eight-million/janitor-eight-million.mp4` (60 s) | ed65b9835f8235b3308f51bda6c7eaea | scheduled |

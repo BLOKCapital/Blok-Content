@@ -46,6 +46,6 @@ Sources: Odlyzko, Physics Today (2020) https://physicstoday.aip.org/features/isa
 ## QA (Dec 9, ~04:00 UTC)
 | Reel | Length | Speech check | Loudness | Size |
 |---|---|---|---|---|
-| R12 janitor-eight-million | ~59.5 s | 10/10 OK; line 1 take swapped so "Read" is said "Reed" | -14.9 LUFS | ~80 MB |
+| R12 janitor-eight-million | 59.8 s | 10/10 OK; line 1 take swapped so "Read" is said "Reed" | -14.9 LUFS | 80 MB |
 | R13 newton-south-sea | 50.6 s | 10/10 OK | -14.8 LUFS | 82 MB |
 Contact sheets checked; board text removed under the hook overlay in line 0 of both, "5 INCHES" label moved inside the board.
