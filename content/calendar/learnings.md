@@ -292,8 +292,9 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,332 at 52 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
 | Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 143 at 34 h (reach 132) | 9.6 s | 37.9% | 2 likes, 0 comments |
 | Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 151 at 30 h (reach 137) | 11.7 s | 39.0% | 2 likes, 0 comments |
-| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 131 at 10 h (reach 110) | 11.5 s | 51.3% | 3 likes, 0 comments |
-| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 178 at 6 h (reach 160) | 12.9 s | 37.3% | 3 likes, 0 comments |
+| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 131 at 24 h (reach 110) | 11.5 s | 51.3% | 3 likes, 0 comments |
+| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 209 at 20 h (reach 186) | 12.9 s | 40.0% | 3 likes, 0 comments |
+| Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | | | | first pick-a-side end question |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 

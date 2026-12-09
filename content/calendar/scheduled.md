@@ -145,7 +145,7 @@ Folder `content/2026-12-09-ig-stickman4/`. Scripts, gate receipts, sources and Q
 
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-09 16:30 | 17:30 / 22:00 | `apple-ten-percent/apple-ten-percent.mp4` (53 s) | c2e99e61380e4f9653b91e477ce1f8cd | scheduled |
+| 2026-12-09 16:30 | 17:30 / 22:00 | `apple-ten-percent/apple-ten-percent.mp4` (53 s) | c2e99e61380e4f9653b91e477ce1f8cd | posted 16:32 UTC, [DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/) |
 | 2026-12-09 20:30 | 21:30 / 02:00 | `bank-mistake/bank-mistake.mp4` (52 s) | 21ed8f7814d4a111bf30be9f7e02707d | scheduled |
 
 ## 2026-12-10 · Instagram Reels stickman batch 5 (standing approval; 2 a day)
