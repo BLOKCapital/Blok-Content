@@ -290,10 +290,10 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #3 Bogle's Folly ([DglJKx_pEc4](https://www.instagram.com/reel/DglJKx_pEc4/)) | Dec 5 20:32 | 216 at 72 h (reach 194) | 13.6 s | 38.9% | 4 likes, 0 comments |
 | Pip #6 print a $100 bill ([Dgm3BJupW5N](https://www.instagram.com/reel/Dgm3BJupW5N/)) | Dec 6 12:31 | 195 at 56 h (reach 163) | 11.5 s | 42.8% | 2 likes, 0 comments (first comment-question reel) |
 | Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,332 at 52 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
-| Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 142 at 28 h (reach 132) | 9.6 s | 38.2% | 2 likes, 0 comments |
-| Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 150 at 24 h (reach 136) | 11.8 s | 39.3% | 1 like, 0 comments |
-| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 128 at 4 h (reach 109) | 11.8 s | 51.8% | 2 likes, 0 comments |
-| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | | | | |
+| Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 143 at 34 h (reach 132) | 9.6 s | 37.9% | 2 likes, 0 comments |
+| Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 151 at 30 h (reach 137) | 11.7 s | 39.0% | 2 likes, 0 comments |
+| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 131 at 10 h (reach 110) | 11.5 s | 51.3% | 3 likes, 0 comments |
+| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 178 at 6 h (reach 160) | 12.9 s | 37.3% | 3 likes, 0 comments |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -340,3 +340,10 @@ Schedule: 2 reels a day from Dec 7 (Sheetal, Dec 6). Dec 8 is already full (Buff
 Dec 7 pair underperformed: $100,000 bill 127 views at 10 h (8.6 s avg, 39% skip), Yap stone 148 at 6 h (12.0 s, 37.6%). Both open on a fact/story, not on a person in trouble. The $2-bill arrest (1,331 views, 14 likes) is still the only stickman breakout besides the vault. Comments: 0 on all reels.
 Changes for Dec 9: both reels open on a real person + a dramatic consequence (a couple charged after spending a bank's $120,000 mistake; the Apple co-founder who sold 10% for $800), and both end on a pick-a-side question ("Would you have told the bank?", "Would you have sold?").
 Kallaway times still blocked (Composio wallet empty); slots stay 16:30 / 20:30 UTC.
+
+## Dec 9 02:13 UTC daily review
+- Pip #4 penny-or-million (would-you-rather, A or B): 178 views at 6 h, 37.3% skip, 12.9 s watch. Ahead of every Dec 7-8 reel at the same age, so a clear pick-a-side choice in line 0 holds people better than a plain fact.
+- Pip #8 Buffett's first stock: 131 at 10 h, 51.3% skip, the worst skip of the stickman run. "Famous person did a small normal thing" isn't dramatic enough; the consequence (his stock dropped) was too mild.
+- Dec 7 pair settled at about 150 views each. Comments still 0 on every reel; the pick-a-side endings (Apple, bank) post today and are the test.
+- Changes for Dec 10: (1) line 0 must carry a big, surprising consequence (a fortune lost or found), not a small fact; (2) both reels end on a yes/no that people can answer about themselves ("Could you live like him?", "Would you have bought back in?").
+- Kallaway's posting times are still unknown: the Composio wallet is still empty (402), so slots stay 16:30 / 20:30 UTC.
