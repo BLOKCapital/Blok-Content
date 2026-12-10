@@ -292,10 +292,10 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,332 at 52 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
 | Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 143 at 34 h (reach 132) | 9.6 s | 37.9% | 2 likes, 0 comments |
 | Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 151 at 30 h (reach 137) | 11.7 s | 39.0% | 2 likes, 0 comments |
-| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 131 at 24 h (reach 110) | 11.5 s | 51.3% | 3 likes, 0 comments |
-| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 211 at 24 h (reach 188) | 12.9 s | 40.1% | 3 likes, 0 comments |
-| Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | 15 at 4 h (reach 13) | 9.9 s | 53.8% | 0 likes, 0 comments (very slow start; first pick-a-side end question) |
-| Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | | | | |
+| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 133 at 34 h (reach 110) | 11.4 s | 51.8% | 3 likes, 0 comments |
+| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 213 at 30 h (reach 189) | 12.8 s | 40.4% | 3 likes, 0 comments |
+| Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | 25 at 10 h (reach 22) | 8.6 s | 52.2% | 0 likes, 0 comments (lowest stickman reach so far; first pick-a-side end question) |
+| Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | 115 at 6 h (reach 90) | 14.2 s | 38.7% | 0 likes, 0 comments |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -349,3 +349,10 @@ Kallaway times still blocked (Composio wallet empty); slots stay 16:30 / 20:30 U
 - Dec 7 pair settled at about 150 views each. Comments still 0 on every reel; the pick-a-side endings (Apple, bank) post today and are the test.
 - Changes for Dec 10: (1) line 0 must carry a big, surprising consequence (a fortune lost or found), not a small fact; (2) both reels end on a yes/no that people can answer about themselves ("Could you live like him?", "Would you have bought back in?").
 - Kallaway's posting times are still unknown: the Composio wallet is still empty (402), so slots stay 16:30 / 20:30 UTC.
+
+## Dec 10 02:13 UTC daily review
+- Pip #11 Apple 10%: only 25 views at 10 h (reach 22), 52% skip. By far the weakest start of any stickman reel. Instagram barely showed it to anyone, so the first-seconds signal was bad: an opening that says "a man owned ten percent of Apple" sounds like trivia, and the payoff ($800) only lands in line 4.
+- Pip #10 bank mistake: 115 views at 6 h, 38.7% skip and 14.2 s average watch (best watch time since the $2 bill arrest). Same person-in-trouble shape as our winner, so it should keep climbing.
+- Comments still 0 on every reel, including both pick-a-side endings. Likes dropped to 0 on the Dec 9 pair. The ending question alone doesn't create comments; the topic has to make people want to argue.
+- Changes for Dec 11: (1) the shock number goes in the first sentence, not later (a rogue trader who sank a 233-year-old bank; a champion who earned hundreds of millions and went bankrupt); (2) end questions about the person's choice that people have opinions on, not a general quiz.
+- Kallaway's times are still unknown (Composio wallet still empty, 402), so the slots stay 16:30 / 20:30 UTC.
