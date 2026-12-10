@@ -154,7 +154,7 @@ Folder `content/2026-12-10-ig-stickman5/`. Scripts, gate receipts, sources and Q
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
 | 2026-12-10 16:30 | 17:30 / 22:00 | `newton-south-sea/newton-south-sea.mp4` (51 s) | 0796bcce7f470d4d6f6b99b2f68a1696 | posted 16:32 UTC, [Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/) |
-| 2026-12-10 20:30 | 21:30 / 02:00 | `janitor-eight-million/janitor-eight-million.mp4` (60 s) | ed65b9835f8235b3308f51bda6c7eaea | scheduled |
+| 2026-12-10 20:30 | 21:30 / 02:00 | `janitor-eight-million/janitor-eight-million.mp4` (60 s) | ed65b9835f8235b3308f51bda6c7eaea | posted 20:33 UTC, [DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/) |
 
 ## 2026-12-11 · Instagram Reels stickman batch 6 (standing approval; 2 a day)
 Folder `content/2026-12-11-ig-stickman6/`. Scripts, gate receipts, sources and QA: `hooks-and-scripts.md`. Shock number in the first sentence; endings ask about the person's choice.
