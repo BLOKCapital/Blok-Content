@@ -293,9 +293,10 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 143 at 34 h (reach 132) | 9.6 s | 37.9% | 2 likes, 0 comments |
 | Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 151 at 30 h (reach 137) | 11.7 s | 39.0% | 2 likes, 0 comments |
 | Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 133 at 34 h (reach 110) | 11.4 s | 51.8% | 3 likes, 0 comments |
-| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 213 at 30 h (reach 189) | 12.8 s | 40.4% | 3 likes, 0 comments |
-| Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | 25 at 10 h (reach 22) | 8.6 s | 52.2% | 0 likes, 0 comments (lowest stickman reach so far; first pick-a-side end question) |
-| Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | 115 at 6 h (reach 90) | 14.2 s | 38.7% | 0 likes, 0 comments |
+| Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 214 at 44 h (reach 189) | 12.8 s | 40.7% | 4 likes, 0 comments |
+| Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | 127 at 24 h (reach 109) | 22.4 s | 33.0% | 0 likes, 0 comments (slow start, 25 at 10 h, then late pickup; best avg watch of any reel) |
+| Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | 148 at 20 h (reach 123) | 15.8 s | 36.6% | 1 like, 0 comments |
+| Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -356,3 +357,5 @@ Kallaway times still blocked (Composio wallet empty); slots stay 16:30 / 20:30 U
 - Comments still 0 on every reel, including both pick-a-side endings. Likes dropped to 0 on the Dec 9 pair. The ending question alone doesn't create comments; the topic has to make people want to argue.
 - Changes for Dec 11: (1) the shock number goes in the first sentence, not later (a rogue trader who sank a 233-year-old bank; a champion who earned hundreds of millions and went bankrupt); (2) end questions about the person's choice that people have opinions on, not a general quiz.
 - Kallaway's times are still unknown (Composio wallet still empty, 402), so the slots stay 16:30 / 20:30 UTC.
+
+Dec 10 16:35 UTC correction: the Apple reel recovered after a slow start (127 views at 24 h, 22.4 s average watch, 33% skip, the best watch time we've had). Its opening wasn't the problem; Instagram just pushed it late. Judge at 24 h, not 10 h.
