@@ -292,12 +292,12 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #5 arrested for real money ([DgnSi1iKyha](https://www.instagram.com/reel/DgnSi1iKyha/)) | Dec 6 16:32 | 1,332 at 52 h (reach 1,202) | 14.7 s | 33.1% | 14 likes, 0 comments |
 | Pip #9 the $100,000 bill ([Dgp3SoTRWAD](https://www.instagram.com/reel/Dgp3SoTRWAD/)) | Dec 7 16:32 | 143 at 34 h (reach 132) | 9.6 s | 37.9% | 2 likes, 0 comments |
 | Pip #7 Yap stone money ([DgqS0rABuDZ](https://www.instagram.com/reel/DgqS0rABuDZ/)) | Dec 7 20:32 | 151 at 30 h (reach 137) | 11.7 s | 39.0% | 2 likes, 0 comments |
-| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 133 at 34 h (reach 110) | 11.4 s | 51.8% | 3 likes, 0 comments |
+| Pip #8 Buffett's first stock ([DgscEqFTiDX](https://www.instagram.com/reel/DgscEqFTiDX/)) | Dec 8 16:31 | 134 at 58 h (reach 111) | 11.3 s | 52.2% | 3 likes, 0 comments |
 | Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 214 at 44 h (reach 189) | 12.8 s | 40.7% | 4 likes, 0 comments |
 | Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | 127 at 28 h (reach 109) | 22.4 s | 33.0% | 0 likes, 0 comments (slow start, 25 at 10 h, then late pickup; best avg watch of any reel) |
 | Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | 149 at 24 h (reach 124) | 16.0 s | 36.3% | 1 like, 0 comments |
-| Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | 26 at 4 h (reach 14) | 14.5 s | 43.8% | |
-| Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | | | | |
+| Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | 31 at 10 h (reach 19) | 11.7 s | 50.0% | 0 likes, 0 comments |
+| Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 5 at 6 h (reach 3) | 11.5 s | 50.0% | 1 like, 0 comments |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -360,3 +360,9 @@ Kallaway times still blocked (Composio wallet empty); slots stay 16:30 / 20:30 U
 - Kallaway's times are still unknown (Composio wallet still empty, 402), so the slots stay 16:30 / 20:30 UTC.
 
 Dec 10 16:35 UTC correction: the Apple reel recovered after a slow start (127 views at 24 h, 22.4 s average watch, 33% skip, the best watch time we've had). Its opening wasn't the problem; Instagram just pushed it late. Judge at 24 h, not 10 h.
+
+## Dec 11 02:13 UTC daily review
+- New pattern since Dec 9: reels start very slowly and pick up later. Apple had 25 views at 10 h and 127 by 24 h. Newton is at 31 views at 10 h and the janitor at 5 views at 6 h. Reach in the first hours comes mostly from followers (about 90% in Spain, so asleep after 22:00 local); non-follower distribution arrives later. Judge at 24 h.
+- Watch time is up even when views are low: Apple 22.4 s and bank 16.0 s average, against 9-12 s for the Dec 7-8 reels. The person + shock story shape keeps people watching.
+- Comments still 0 across 15 stickman reels.
+- Changes for Dec 12: (1) keep reels under ~50 s (the janitor reel ran 60 s); (2) a "statement vs proof" story (Madoff) that ties straight to BLOK's "see every holding" line, and a "you might own a fortune and not know it" story (flea-market Declaration of Independence) with a sell/keep question people can argue about.
