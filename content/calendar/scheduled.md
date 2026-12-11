@@ -161,7 +161,7 @@ Folder `content/2026-12-11-ig-stickman6/`. Scripts, gate receipts, sources and Q
 
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-11 16:30 | 17:30 / 22:00 | `rogue-trader/rogue-trader.mp4` (61 s) | 814e48abd9c83855642d35b68820830e | scheduled |
+| 2026-12-11 16:30 | 17:30 / 22:00 | `rogue-trader/rogue-trader.mp4` (61 s) | 814e48abd9c83855642d35b68820830e | posted 16:31 UTC, [Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/) |
 | 2026-12-11 20:30 | 21:30 / 02:00 | `tyson-bankrupt/tyson-bankrupt.mp4` (47 s) | b1d08d722a208be23b5b09b602c1901e | scheduled |
 
 ## 2026-12-12 · Instagram Reels stickman batch 7 (standing approval; 2 a day)

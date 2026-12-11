@@ -296,8 +296,9 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 214 at 44 h (reach 189) | 12.8 s | 40.7% | 4 likes, 0 comments |
 | Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | 127 at 28 h (reach 109) | 22.4 s | 33.0% | 0 likes, 0 comments (slow start, 25 at 10 h, then late pickup; best avg watch of any reel) |
 | Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | 149 at 24 h (reach 124) | 16.0 s | 36.3% | 1 like, 0 comments |
-| Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | 31 at 10 h (reach 19) | 11.7 s | 50.0% | 0 likes, 0 comments |
-| Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 5 at 6 h (reach 3) | 11.5 s | 50.0% | 1 like, 0 comments |
+| Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | 46 at 24 h (reach 33) | 9.2 s | 48.6% | 0 likes, 0 comments |
+| Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 10 at 20 h (reach 8) | 11.6 s | 55.6% | 1 like, 0 comments |
+| Pip #14 rogue trader ([Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/)) | Dec 11 16:31 | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -366,3 +367,5 @@ Dec 10 16:35 UTC correction: the Apple reel recovered after a slow start (127 vi
 - Watch time is up even when views are low: Apple 22.4 s and bank 16.0 s average, against 9-12 s for the Dec 7-8 reels. The person + shock story shape keeps people watching.
 - Comments still 0 across 15 stickman reels.
 - Changes for Dec 12: (1) keep reels under ~50 s (the janitor reel ran 60 s); (2) a "statement vs proof" story (Madoff) that ties straight to BLOK's "see every holding" line, and a "you might own a fortune and not know it" story (flea-market Declaration of Independence) with a sell/keep question people can argue about.
+
+Dec 11 16:35 UTC: the Dec 10 pair did not recover the way Apple did. Newton reached 46 views at 24 h and the janitor 10 at 20 h, against 130-210 for reels a few days earlier. Reach has dropped across the account, not just for one topic. Possible causes to check: the AI info label still missing on recent reels, or the near-identical look of every reel (same hall and board). Next batch: vary the set and opening shot.
