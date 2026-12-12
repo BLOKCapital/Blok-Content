@@ -296,10 +296,14 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #4 penny or the million ([Dgs3h1DPSyr](https://www.instagram.com/reel/Dgs3h1DPSyr/)) | Dec 8 20:31 | 214 at 44 h (reach 189) | 12.8 s | 40.7% | 4 likes, 0 comments |
 | Pip #11 sold 10% of Apple ([DgvA7xEvXJe](https://www.instagram.com/reel/DgvA7xEvXJe/)) | Dec 9 16:32 | 127 at 28 h (reach 109) | 22.4 s | 33.0% | 0 likes, 0 comments (slow start, 25 at 10 h, then late pickup; best avg watch of any reel) |
 | Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | 149 at 24 h (reach 124) | 16.0 s | 36.3% | 1 like, 0 comments |
-| Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | 46 at 24 h (reach 33) | 9.2 s | 48.6% | 0 likes, 0 comments |
-| Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 10 at 20 h (reach 8) | 11.6 s | 55.6% | 1 like, 0 comments |
-| Pip #14 rogue trader ([Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/)) | Dec 11 16:31 | 118 at 4 h (reach 105) | 12.0 s | 37.7% | |
-| Pip #15 Tyson bankrupt ([Dg0l6XzxjAL](https://www.instagram.com/reel/Dg0l6XzxjAL/)) | Dec 11 20:31 | | | | |
+| Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | 46 at 34 h (reach 34) | 9.0 s | 51.4% | 0 likes, 0 comments |
+| Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 10 at 30 h (reach 8) | 11.6 s | 55.6% | 1 like, 0 comments |
+| Pip #14 rogue trader ([Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/)) | Dec 11 16:31 | 119 at 10 h (reach 107; 118 of them in the first 4 h) | 11.9 s | 38.3% | 0 likes, 0 comments |
+| Pip #15 Tyson bankrupt ([Dg0l6XzxjAL](https://www.instagram.com/reel/Dg0l6XzxjAL/)) | Dec 11 20:31 | 43 at 6 h (reach 38) | 9.7 s | 36.1% | 0 likes, 0 comments |
+| Pip #17 $4 painting (flea market) | Dec 12 16:30 (scheduled) | | | | |
+| Pip #16 Madoff statements | Dec 12 20:30 (scheduled) | | | | |
+| Pip #18 the last penny | Dec 13 16:30 (scheduled) | | | | |
+| Pip #19 Cold War cash bunker | Dec 13 20:30 (scheduled) | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -372,3 +376,11 @@ Dec 10 16:35 UTC correction: the Apple reel recovered after a slow start (127 vi
 Dec 11 16:35 UTC: the Dec 10 pair did not recover the way Apple did. Newton reached 46 views at 24 h and the janitor 10 at 20 h, against 130-210 for reels a few days earlier. Reach has dropped across the account, not just for one topic. Possible causes to check: the AI info label still missing on recent reels, or the near-identical look of every reel (same hall and board). Next batch: vary the set and opening shot.
 
 Dec 11 20:35 UTC correction: the rogue-trader reel hit 118 views in 4 h (37.7% skip), the fastest start in a week, so reach is not down account-wide. The Dec 10 pair (Newton, janitor) just didn't land; the reels that start fast open on a single dramatic event with a number (sank a 233-year-old bank, $120,000 by mistake, arrested over a $2 bill).
+
+## Dec 12 02:13 UTC daily review
+- Reels now get one short push and then stop. Rogue trader had 118 views at 4 h and 119 at 10 h. Tyson has 43 at 6 h. Newton (46) and the janitor (10) never picked up.
+- Average watch is 9-12 s on reels that run 47-61 s. Most viewers leave long before the Pip and BLOK lines.
+- Our two breakouts, the gold vault (1,539) and the $2-bill arrest (1,332), were both about money itself: a hidden place and a strange rule. The famous-person money stories (Buffett, Newton, Tyson, the rogue trader) all stalled at 40-150.
+- Changes for Dec 13: (1) 8 lines instead of 10, aiming for about 35-40 s; (2) back to "money itself" topics: America's last penny (cost 3.69 cents to make) and the Cold War bunker that held billions in cash, including $2 bills; (3) new looks: the penny reel opens on a sunny street and tells its facts on the office chalkboard, and the bunker reel uses a concrete hall with green cash piles and a dark hazard-striped board.
+- Kallaway's times are still unknown (Composio wallet empty), so the slots stay 16:30 / 20:30 UTC.
+
