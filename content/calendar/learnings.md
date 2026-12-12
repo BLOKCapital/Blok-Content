@@ -300,8 +300,8 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 10 at 30 h (reach 8) | 11.6 s | 55.6% | 1 like, 0 comments |
 | Pip #14 rogue trader ([Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/)) | Dec 11 16:31 | 133 at 24 h (reach 120; 118 in the first 4 h) | 11.5 s | 39.5% | 1 like, 0 comments |
 | Pip #15 Tyson bankrupt ([Dg0l6XzxjAL](https://www.instagram.com/reel/Dg0l6XzxjAL/)) | Dec 11 20:31 | 115 at 20 h (reach 108) | 9.8 s | 34.0% | 2 likes, 0 comments |
-| Pip #17 $4 painting ([Dg2vUtssvYh](https://www.instagram.com/reel/Dg2vUtssvYh/)) | Dec 12 16:32 | | | | |
-| Pip #16 Madoff statements | Dec 12 20:30 (scheduled) | | | | |
+| Pip #17 $4 painting ([Dg2vUtssvYh](https://www.instagram.com/reel/Dg2vUtssvYh/)) | Dec 12 16:32 | 11 at 4 h (reach 10) | 8.3 s | 70% | 0 likes, 0 comments (slow start) |
+| Pip #16 Madoff statements ([Dg3KsK1MxHL](https://www.instagram.com/reel/Dg3KsK1MxHL/)) | Dec 12 20:31 | | | | |
 | Pip #18 the last penny | Dec 13 16:30 (scheduled) | | | | |
 | Pip #19 Cold War cash bunker | Dec 13 20:30 (scheduled) | | | | |
 
