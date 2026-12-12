@@ -169,7 +169,7 @@ Folder `content/2026-12-12-ig-stickman7/`. Scripts, gate receipts, sources and Q
 
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-12 16:30 | 17:30 / 22:00 | `flea-market-declaration/flea-market-declaration.mp4` (56 s) | ae7dfba260ed88e72d9ef4f112dd3e63 | scheduled |
+| 2026-12-12 16:30 | 17:30 / 22:00 | `flea-market-declaration/flea-market-declaration.mp4` (56 s) | ae7dfba260ed88e72d9ef4f112dd3e63 | posted 16:32 UTC, [Dg2vUtssvYh](https://www.instagram.com/reel/Dg2vUtssvYh/) |
 | 2026-12-12 20:30 | 21:30 / 02:00 | `madoff-statements/madoff-statements.mp4` (58 s) | 31de5deac9e4bf72350cf440707bf2c6 | scheduled |
 
 ## 2026-12-13 · Instagram Reels stickman batch 8 (standing approval; 2 a day)

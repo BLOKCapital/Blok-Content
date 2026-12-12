@@ -298,9 +298,9 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #10 $120,000 bank mistake ([DgvcTLixuc5](https://www.instagram.com/reel/DgvcTLixuc5/)) | Dec 9 20:32 | 149 at 24 h (reach 124) | 16.0 s | 36.3% | 1 like, 0 comments |
 | Pip #13 Newton South Sea ([Dgxlwunsrxt](https://www.instagram.com/reel/Dgxlwunsrxt/)) | Dec 10 16:32 | 46 at 34 h (reach 34) | 9.0 s | 51.4% | 0 likes, 0 comments |
 | Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 10 at 30 h (reach 8) | 11.6 s | 55.6% | 1 like, 0 comments |
-| Pip #14 rogue trader ([Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/)) | Dec 11 16:31 | 119 at 10 h (reach 107; 118 of them in the first 4 h) | 11.9 s | 38.3% | 0 likes, 0 comments |
-| Pip #15 Tyson bankrupt ([Dg0l6XzxjAL](https://www.instagram.com/reel/Dg0l6XzxjAL/)) | Dec 11 20:31 | 43 at 6 h (reach 38) | 9.7 s | 36.1% | 0 likes, 0 comments |
-| Pip #17 $4 painting (flea market) | Dec 12 16:30 (scheduled) | | | | |
+| Pip #14 rogue trader ([Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/)) | Dec 11 16:31 | 133 at 24 h (reach 120; 118 in the first 4 h) | 11.5 s | 39.5% | 1 like, 0 comments |
+| Pip #15 Tyson bankrupt ([Dg0l6XzxjAL](https://www.instagram.com/reel/Dg0l6XzxjAL/)) | Dec 11 20:31 | 115 at 20 h (reach 108) | 9.8 s | 34.0% | 2 likes, 0 comments |
+| Pip #17 $4 painting ([Dg2vUtssvYh](https://www.instagram.com/reel/Dg2vUtssvYh/)) | Dec 12 16:32 | | | | |
 | Pip #16 Madoff statements | Dec 12 20:30 (scheduled) | | | | |
 | Pip #18 the last penny | Dec 13 16:30 (scheduled) | | | | |
 | Pip #19 Cold War cash bunker | Dec 13 20:30 (scheduled) | | | | |
@@ -384,3 +384,4 @@ Dec 11 20:35 UTC correction: the rogue-trader reel hit 118 views in 4 h (37.7% s
 - Changes for Dec 13: (1) 8 lines instead of 10, aiming for about 35-40 s; (2) back to "money itself" topics: America's last penny (cost 3.69 cents to make) and the Cold War bunker that held billions in cash, including $2 bills; (3) new looks: the penny reel opens on a sunny street and tells its facts on the office chalkboard, and the bunker reel uses a concrete hall with green cash piles and a dark hazard-striped board.
 - Kallaway's times are still unknown (Composio wallet empty), so the slots stay 16:30 / 20:30 UTC.
 
+Dec 12 16:35 UTC: Tyson climbed from 43 views at 6 h to 115 at 20 h (34% skip), so it got a late push like Apple did. Rogue trader is at 133 at 24 h. Both land in the usual 110-150 range, not a stall.
