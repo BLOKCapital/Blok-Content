@@ -1,0 +1,42 @@
+[
+ {
+  "show": "In the 1920s, con man Victor Lustig sold a box he said could copy $100 bills. People paid him thousands for it.",
+  "say": "In the nineteen twenties, con man Victor Lustig sold a box he said could copy hundred-dollar bills. People paid him thousands for it.",
+  "gap": 0.25
+ },
+ {
+  "show": "He'd slide a real $100 bill inside, turn the dials, and tell the buyer to wait six hours.",
+  "say": "He'd slide a real hundred-dollar bill inside, turn the dials, and tell the buyer to wait six hours.",
+  "gap": 0.25
+ },
+ {
+  "show": "Then out came two bills. It looked like it worked.",
+  "say": "Then out came two bills. It looked like it worked.",
+  "gap": 0.25
+ },
+ {
+  "show": "The trick: he'd hidden the extra bills inside before the demo. The box couldn't copy anything.",
+  "say": "The trick: he'd hidden the extra bills inside before the demo. The box couldn't copy anything.",
+  "gap": 0.25
+ },
+ {
+  "show": "By the time buyers found out, Lustig was gone. In 1935, he was finally arrested, and later sent to Alcatraz.",
+  "say": "By the time buyers found out, Lustig was gone. In nineteen thirty-five, he was finally arrested, and later sent to Alcatraz.",
+  "gap": 0.25
+ },
+ {
+  "show": "Pip's takeaway: if you can't see how your money works, ask before you hand it over.",
+  "say": "Pip's takeaway: if you can't see how your money works, ask before you hand it over.",
+  "gap": 0.25
+ },
+ {
+  "show": "BLOK has no minimum. Anyone can start a portfolio and see every holding, any time. Investing has risks; you can lose money.",
+  "say": "Blok has no minimum. Anyone can start a portfolio and see every holding, any time. Investing has risks; you can lose money.",
+  "gap": 0.25
+ },
+ {
+  "show": "Would you have bought the box after seeing it work? Comment yes or no. Follow, Pip has more questions.",
+  "say": "Would you have bought the box after seeing it work? Comment yes or no. Follow, Pip has more questions.",
+  "gap": 0.25
+ }
+]
