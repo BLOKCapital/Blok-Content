@@ -302,8 +302,8 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #15 Tyson bankrupt ([Dg0l6XzxjAL](https://www.instagram.com/reel/Dg0l6XzxjAL/)) | Dec 11 20:31 | 115 at 20 h (reach 108) | 9.8 s | 34.0% | 2 likes, 0 comments |
 | Pip #17 $4 painting ([Dg2vUtssvYh](https://www.instagram.com/reel/Dg2vUtssvYh/)) | Dec 12 16:32 | 71 at 24 h (reach 66; 17 at 10 h) | 11.4 s | 47.8% | 1 like, 0 comments |
 | Pip #16 Madoff statements ([Dg3KsK1MxHL](https://www.instagram.com/reel/Dg3KsK1MxHL/)) | Dec 12 20:31 | 144 at 20 h (reach 133) | 11.2 s | 41.0% | 1 like, 0 comments |
-| Pip #18 the last penny ([Dg5UA5LBeD9](https://www.instagram.com/reel/Dg5UA5LBeD9/)) | Dec 13 16:32 | | | | |
-| Pip #19 Cold War cash bunker | Dec 13 20:30 (scheduled) | | | | |
+| Pip #18 the last penny ([Dg5UA5LBeD9](https://www.instagram.com/reel/Dg5UA5LBeD9/)) | Dec 13 16:32 | 119 at 4 h (reach 111) | 12.5 s | 36.7% | 0 likes, 0 comments |
+| Pip #19 Cold War cash bunker ([Dg5veo-ypFp](https://www.instagram.com/reel/Dg5veo-ypFp/)) | Dec 13 20:32 | | | | |
 | Pip #20 Lustig's money box | Dec 14 16:30 (scheduled) | | | | |
 | Pip #21 D.B. Cooper's serial numbers | Dec 14 20:30 (scheduled) | | | | |
 
