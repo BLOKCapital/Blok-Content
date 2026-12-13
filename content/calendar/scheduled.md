@@ -177,7 +177,7 @@ Folder `content/2026-12-13-ig-stickman8/`. Scripts, gate receipts, sources and Q
 
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-13 16:30 | 17:30 / 22:00 | `last-penny/last-penny.mp4` (48 s) | 2291d635928b2cd71ebd07f6d5d56754 | scheduled (trig_012vApLjPcrYzzZMLJjQaVat) |
+| 2026-12-13 16:30 | 17:30 / 22:00 | `last-penny/last-penny.mp4` (48 s) | 2291d635928b2cd71ebd07f6d5d56754 | posted 16:32 UTC, [Dg5UA5LBeD9](https://www.instagram.com/reel/Dg5UA5LBeD9/) |
 | 2026-12-13 20:30 | 21:30 / 02:00 | `cash-bunker/cash-bunker.mp4` (50 s) | be389035fab045d34a1ccff5142e611b | scheduled (trig_01Jt2CZuTzMsD4W4ykj3WCMk) |
 
 ## 2026-12-14 · Instagram Reels stickman batch 9 (standing approval; 2 a day)
