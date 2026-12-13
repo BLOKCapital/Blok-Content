@@ -185,5 +185,5 @@ Folder `content/2026-12-14-ig-stickman9/`. Scripts, gate receipts, sources and Q
 
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-14 16:30 | 17:30 / 22:00 | `money-box/money-box.mp4` (49 s) | dc27669ceb51842b143d0af19736d289 | scheduled |
-| 2026-12-14 20:30 | 21:30 / 02:00 | `cooper-serials/cooper-serials.mp4` (49 s) | 4e8ea5e306d0a54fadf7c17b70d6a1e5 | scheduled |
+| 2026-12-14 16:30 | 17:30 / 22:00 | `money-box/money-box.mp4` (49 s) | dc27669ceb51842b143d0af19736d289 | scheduled (trig_01E43cdtVoKa4PvhUSKUnRNX) |
+| 2026-12-14 20:30 | 21:30 / 02:00 | `cooper-serials/cooper-serials.mp4` (49 s) | 4e8ea5e306d0a54fadf7c17b70d6a1e5 | scheduled (trig_016NvA2TrXkCvSCfoHx6KM8e) |
