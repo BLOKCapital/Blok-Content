@@ -300,12 +300,14 @@ Targets for the stickman format: skip ≤40%, avg watch ≥10 s, 150+ views at 2
 | Pip #12 janitor $8 million ([DgyBKKbgQTX](https://www.instagram.com/reel/DgyBKKbgQTX/)) | Dec 10 20:33 | 10 at 30 h (reach 8) | 11.6 s | 55.6% | 1 like, 0 comments |
 | Pip #14 rogue trader ([Dg0KayRsFyZ](https://www.instagram.com/reel/Dg0KayRsFyZ/)) | Dec 11 16:31 | 133 at 24 h (reach 120; 118 in the first 4 h) | 11.5 s | 39.5% | 1 like, 0 comments |
 | Pip #15 Tyson bankrupt ([Dg0l6XzxjAL](https://www.instagram.com/reel/Dg0l6XzxjAL/)) | Dec 11 20:31 | 115 at 20 h (reach 108) | 9.8 s | 34.0% | 2 likes, 0 comments |
-| Pip #17 $4 painting ([Dg2vUtssvYh](https://www.instagram.com/reel/Dg2vUtssvYh/)) | Dec 12 16:32 | 71 at 24 h (reach 66; 17 at 10 h) | 11.4 s | 47.8% | 1 like, 0 comments |
-| Pip #16 Madoff statements ([Dg3KsK1MxHL](https://www.instagram.com/reel/Dg3KsK1MxHL/)) | Dec 12 20:31 | 144 at 20 h (reach 133) | 11.2 s | 41.0% | 1 like, 0 comments |
-| Pip #18 the last penny ([Dg5UA5LBeD9](https://www.instagram.com/reel/Dg5UA5LBeD9/)) | Dec 13 16:32 | 119 at 4 h (reach 111) | 12.5 s | 36.7% | 0 likes, 0 comments |
-| Pip #19 Cold War cash bunker ([Dg5veo-ypFp](https://www.instagram.com/reel/Dg5veo-ypFp/)) | Dec 13 20:32 | | | | |
+| Pip #17 $4 painting ([Dg2vUtssvYh](https://www.instagram.com/reel/Dg2vUtssvYh/)) | Dec 12 16:32 | 71 at 34 h (reach 66) | 11.3 s | 49.3% | 1 like, 0 comments |
+| Pip #16 Madoff statements ([Dg3KsK1MxHL](https://www.instagram.com/reel/Dg3KsK1MxHL/)) | Dec 12 20:31 | 144 at 30 h (reach 134) | 11.1 s | 41.0% | 1 like, 0 comments |
+| Pip #18 the last penny ([Dg5UA5LBeD9](https://www.instagram.com/reel/Dg5UA5LBeD9/)) | Dec 13 16:32 | 119 at 10 h (reach 111; all in the first 4 h) | 12.5 s | 36.7% | 0 likes, 0 comments |
+| Pip #19 Cold War cash bunker ([Dg5veo-ypFp](https://www.instagram.com/reel/Dg5veo-ypFp/)) | Dec 13 20:32 | 46 at 6 h (reach 40) | 7.8 s | 45.0% | 0 likes, 0 comments |
 | Pip #20 Lustig's money box | Dec 14 16:30 (scheduled) | | | | |
 | Pip #21 D.B. Cooper's serial numbers | Dec 14 20:30 (scheduled) | | | | |
+| Pip #22 DMV pennies | Dec 15 16:30 (scheduled) | | | | |
+| Pip #23 the $17 million van | Dec 15 20:30 (scheduled) | | | | |
 
 Dec 4 07:24 UTC, Sheetal: the comment-FUND auto-DM is set up, and she wants topics chosen so people interact and comment. Added a direct comment question to each Dec 5 caption. From the next batch: every reel ends its script (and caption) with one easy question viewers can answer in a word, and topics are scored for "would people argue or share their own answer in the comments".
 
@@ -393,4 +395,10 @@ Dec 12 16:35 UTC: Tyson climbed from 43 views at 6 h to 115 at 20 h (34% skip), 
 - There's a clear split. Openers about crime, scandal or someone in trouble start fast: the $2-bill arrest (1,332), the bank mistake (149), Madoff (139) and the rogue trader (133). Openers about "found or missed a fortune" start slow and get skipped: the flea market, the janitor, Newton and Apple. People stop for trouble, not for windfalls.
 - Comments are still 0 and follower count is flat.
 - Changes for Dec 14: two crime stories with a money twist. Victor Lustig's fake money-printing box is a con with a yes/no question ("would you have bought it?"). D.B. Cooper's ransom serial numbers is an unsolved mystery with a question people argue about ("did he survive?"), which is our best shot yet at comments. Tonight's penny and bunker reels test the "money itself" angle.
+
+## Dec 14 02:13 UTC daily review
+- Penny: 119 views in 4 h with a 36.7% skip rate and 12.5 s average watch, the best watch of this week. It then got no further push (still 119 at 10 h). Bunker: 46 at 6 h, 45% skip, 7.8 s watch; the slow "during the Cold War, the Federal Reserve..." opening has no single person.
+- The account is on a plateau: almost every reel gets one push of about 110-150 views and then stops. Breakouts (the vault at 1,539 and the $2 bill at 1,332) came from a later second push that we haven't reproduced. Comments are 0 across 21 stickman reels, and likes are 0-2.
+- What still holds: a named person in trouble, with a number in the first sentence, gets the fastest start (rogue trader, Madoff, penny/Treasurer). Hooks without a person (bunker) or about windfalls (flea market) get skipped.
+- Changes for Dec 15: (1) both hooks are a named person in conflict, either with the government (a man paying the DMV in pennies, which has a legal twist people argue about) or with the law (a vault supervisor who drove off with $17 million and was undone by his partners' spending); (2) both questions are opinion questions with no right answer ("Should every store have to accept cash?", "Could you sit on $17 million without spending it?"), to try once more for comments.
 

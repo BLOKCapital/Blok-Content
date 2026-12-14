@@ -187,3 +187,11 @@ Folder `content/2026-12-14-ig-stickman9/`. Scripts, gate receipts, sources and Q
 |---|---|---|---|---|
 | 2026-12-14 16:30 | 17:30 / 22:00 | `money-box/money-box.mp4` (49 s) | dc27669ceb51842b143d0af19736d289 | scheduled (trig_01E43cdtVoKa4PvhUSKUnRNX) |
 | 2026-12-14 20:30 | 21:30 / 02:00 | `cooper-serials/cooper-serials.mp4` (49 s) | 4e8ea5e306d0a54fadf7c17b70d6a1e5 | scheduled (trig_016NvA2TrXkCvSCfoHx6KM8e) |
+
+## 2026-12-15 · Instagram Reels stickman batch 10 (standing approval; 2 a day)
+Folder `content/2026-12-15-ig-stickman10/`. Scripts, gate receipts, sources and QA: `hooks-and-scripts.md`.
+
+| When (UTC) | Spain / IST | Piece | md5 | Status |
+|---|---|---|---|---|
+| 2026-12-15 16:30 | 17:30 / 22:00 | `dmv-pennies/dmv-pennies.mp4` (55 s) | 570d42590bc2ff071fff40b4a05708c4 | scheduled |
+| 2026-12-15 20:30 | 21:30 / 02:00 | `vault-van/vault-van.mp4` (47 s) | 11e5cb91d49bea4413dc43197d248544 | scheduled |
