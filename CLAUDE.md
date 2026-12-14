@@ -11,6 +11,8 @@ Read this file first in every session. For depth, go to `knowledge/` and `brand/
 > list of approaches that don't work. Follow it instead of rediscovering. If you learn something new, update it.
 > The only approval needed per post is the user's "yes" to the final media + caption.
 
+> **Instagram posting is STOPPED (Sheetal, Dec 14 2026): "Stop posting on Instagram from now on." Do not post or schedule Instagram content until she says otherwise.**
+
 > **Instagram rule (overrides everything below for Instagram):** @blok.capital targets people
 > who invest in **mutual funds, ETFs and traditional finance**. Content is **purely educational**:
 > why on-chain finance is good, why an on-chain portfolio is great, and why it matters. **No crypto

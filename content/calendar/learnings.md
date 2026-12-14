@@ -402,3 +402,7 @@ Dec 12 16:35 UTC: Tyson climbed from 43 views at 6 h to 115 at 20 h (34% skip), 
 - What still holds: a named person in trouble, with a number in the first sentence, gets the fastest start (rogue trader, Madoff, penny/Treasurer). Hooks without a person (bunker) or about windfalls (flea market) get skipped.
 - Changes for Dec 15: (1) both hooks are a named person in conflict, either with the government (a man paying the DMV in pennies, which has a legal twist people argue about) or with the law (a vault supervisor who drove off with $17 million and was undone by his partners' spending); (2) both questions are opinion questions with no right answer ("Should every store have to accept cash?", "Could you sit on $17 million without spending it?"), to try once more for comments.
 
+
+## Dec 14: Instagram posting stopped
+
+Sheetal, Dec 14 11:54 UTC: "Stop posting on Instagram from now on." Cancelled before posting: money box and D.B. Cooper (Dec 14), DMV pennies and the $17M van (Dec 15). The daily review/reel loop and all older Instagram scheduled tasks are disabled. The finished reels stay in content/2026-12-14-ig-stickman9/ and content/2026-12-15-ig-stickman10/ in case posting resumes.
