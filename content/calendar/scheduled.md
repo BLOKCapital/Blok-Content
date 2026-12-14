@@ -193,5 +193,5 @@ Folder `content/2026-12-15-ig-stickman10/`. Scripts, gate receipts, sources and 
 
 | When (UTC) | Spain / IST | Piece | md5 | Status |
 |---|---|---|---|---|
-| 2026-12-15 16:30 | 17:30 / 22:00 | `dmv-pennies/dmv-pennies.mp4` (55 s) | 570d42590bc2ff071fff40b4a05708c4 | scheduled |
-| 2026-12-15 20:30 | 21:30 / 02:00 | `vault-van/vault-van.mp4` (47 s) | 11e5cb91d49bea4413dc43197d248544 | scheduled |
+| 2026-12-15 16:30 | 17:30 / 22:00 | `dmv-pennies/dmv-pennies.mp4` (55 s) | 570d42590bc2ff071fff40b4a05708c4 | scheduled (trig_013x27qb9LuSmmRfAVFd3v9C) |
+| 2026-12-15 20:30 | 21:30 / 02:00 | `vault-van/vault-van.mp4` (47 s) | 11e5cb91d49bea4413dc43197d248544 | scheduled (trig_01SCcif6sXX3c9Wp6FKXwmH8) |
